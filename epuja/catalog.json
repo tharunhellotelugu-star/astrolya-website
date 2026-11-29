@@ -1,70 +1,8 @@
 {
  "version": 1,
- "updated": "2026-11-28",
- "validUntil": "2026-11-28",
+ "updated": "2026-11-29",
+ "validUntil": "2026-11-29",
  "pujas": [
-  {
-   "key": "en_1532",
-   "tags": [],
-   "date": "2026-11-28",
-   "v": {
-    "en": {
-     "id": 1532,
-     "t": "Maa Chhinnamasta Siddhi Puja",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795170193847-232400.webp"
-    }
-   }
-  },
-  {
-   "key": "kn_1552",
-   "tags": [],
-   "date": "2026-11-29",
-   "v": {
-    "kn": {
-     "id": 1552,
-     "t": "ವಿಶ್ವರೂಪ ವಿಷ್ಣುಮಾಯಾ ಮಹಾಹೋಮ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795242767278-224495.webp"
-    }
-   }
-  },
-  {
-   "key": "ml_1606",
-   "tags": [],
-   "date": "2026-11-29",
-   "v": {
-    "ml": {
-     "id": 1606,
-     "t": "വിശ്വരൂപ വിഷ്ണുമായ മഹാഹോമം",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795438198521-666034.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1466",
-   "tags": [],
-   "date": "2026-11-29",
-   "v": {
-    "ta": {
-     "id": 1466,
-     "t": "விஸ்வரூப விஷ்ணு மாயா மகா ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795423491209-282896.webp"
-    }
-   }
-  },
-  {
-   "key": "te_1602",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-11-29",
-   "v": {
-    "te": {
-     "id": 1602,
-     "t": "ప్రతికూల శక్తుల నుంచి రక్షణ కల్పించే విశ్వరూప విష్ణుమాయా మహా హోమం - మీ గోత్రనామాలతో!",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795432244945-36050.webp"
-    }
-   }
-  },
   {
    "key": "kn_1352",
    "tags": [
@@ -318,6 +256,20 @@
    }
   },
   {
+   "key": "ml_1711",
+   "tags": [
+    "protection"
+   ],
+   "date": "2026-12-01",
+   "v": {
+    "ml": {
+     "id": 1711,
+     "t": "കാശിയിൽ കാലഭൈരവ ജയന്തി വിശേഷ പൂജ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795872096498-356533.webp"
+    }
+   }
+  },
+  {
    "key": "ta_1484",
    "tags": [
     "protection"
@@ -326,7 +278,7 @@
    "v": {
     "ta": {
      "id": 1484,
-     "t": "மகா கால பைரவர் ஹோமம் (கால பைரவர் ஜெயந்தி சிறப்பு வழிபாடு)",
+     "t": "மகா கால பைரவர் ஹோமம்",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1794980414814-91063.webp"
     }
    }
@@ -840,6 +792,48 @@
    }
   },
   {
+   "key": "ml_1704",
+   "tags": [
+    "rahu_ketu"
+   ],
+   "date": "2026-12-05",
+   "v": {
+    "ml": {
+     "id": 1704,
+     "t": "മഹാ രാഹു-കേതു രാശിമാറ്റ വിശേഷ ഹോമം & അഭിഷേകം (തിരുനാഗേശ്വരം)",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795856268303-375924.webp"
+    }
+   }
+  },
+  {
+   "key": "ml_1705",
+   "tags": [
+    "rahu_ketu"
+   ],
+   "date": "2026-12-05",
+   "v": {
+    "ml": {
+     "id": 1705,
+     "t": "മഹാ രാഹു-കേതു രാശിമാറ്റ വിശേഷ ഹോമം & അഭിഷേകം",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795856288482-411848.webp"
+    }
+   }
+  },
+  {
+   "key": "ml_1707",
+   "tags": [
+    "rahu_ketu"
+   ],
+   "date": "2026-12-05",
+   "v": {
+    "ml": {
+     "id": 1707,
+     "t": "മഹാ രാഹു-കേതു രാശിമാറ്റ വിശേഷ ഹോമങ്ങൾ 2026",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795858397278-75111.webp"
+    }
+   }
+  },
+  {
    "key": "ta_1479",
    "tags": [
     "rahu_ketu"
@@ -1019,7 +1013,7 @@
    "v": {
     "kn": {
      "id": 1661,
-     "t": "ರಾಮೇಶ್ವರಂನಲ್ಲಿ ಪಾರ್ಥಿವ ಶಿವಲಿಂಗಗಳಿಗೆ ರುದ್ರಾಭಿಷೇಕ ಮತ್ತು ಅಘೋರ ರುದ್ರ ಪಾಶುಪತ ಹೋಮ",
+     "t": "ರಾಮೇಶ್ವರ ಕ್ಷೇತ್ರದಲ್ಲಿ ಪಾರ್ಥಿವ ಶಿವಲಿಂಗಗಳಿಗೆ ರುದ್ರಾಭಿಷೇಕ ಮತ್ತು ಅಘೋರ ರುದ್ರ ಪಾಶುಪತ ಹೋಮ",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795600088006-188016.webp"
     }
    }
@@ -1116,6 +1110,20 @@
      "id": 1679,
      "t": "7,000 Mangal Grah Shanti Mantra Jaap and Hanuman Suraksha Maha-Havan",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795682602244-912440.webp"
+    }
+   }
+  },
+  {
+   "key": "en_1712",
+   "tags": [
+    "money"
+   ],
+   "date": "2026-12-08",
+   "v": {
+    "en": {
+     "id": 1712,
+     "t": "Special Wealth and Prosperity Maha Puja on Margashirsha Amavasya at Kalighat",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795875733563-614172.webp"
     }
    }
   },
@@ -1292,7 +1300,7 @@
     "kn": {
      "id": 1697,
      "t": "ಶನಿ ತೈಲಾಭಿಷೇಕ ಮತ್ತು ಶನಿಗ್ರಹ ಶಾಂತಿ ಹೋಮ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795774313116-87663.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795864738036-963422.webp"
     }
    }
   },
