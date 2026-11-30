@@ -1,34 +1,8 @@
 {
  "version": 1,
- "updated": "2026-11-29",
- "validUntil": "2026-11-29",
+ "updated": "2026-11-30",
+ "validUntil": "2026-11-30",
  "pujas": [
-  {
-   "key": "kn_1352",
-   "tags": [
-    "shiva"
-   ],
-   "date": "2026-11-30",
-   "v": {
-    "kn": {
-     "id": 1352,
-     "t": "ಕಾರ್ತಿಕ ಮಹಾ ಶಿವೋತ್ಸವ; 9 ದಿನಗಳು, 9 ವಿಶೇಷ ಶಿವ ಪೂಜೆಗಳು",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1794815067237-906427.webp"
-    }
-   }
-  },
-  {
-   "key": "kn_1367",
-   "tags": [],
-   "date": "2026-11-30",
-   "v": {
-    "kn": {
-     "id": 1367,
-     "t": "ಉಜ್ಜಯಿನಿಯಲ್ಲಿ ಸ್ಫಟಿಕ ಲಿಂಗಕ್ಕೆ ಭಸ್ಮಾಭಿಷೇಕ ಮತ್ತು 1,00,000 ಬಿಲ್ವಾರ್ಚನೆ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1794311742490-619737.webp"
-    }
-   }
-  },
   {
    "key": "te_1233",
    "tags": [],
@@ -1128,6 +1102,20 @@
    }
   },
   {
+   "key": "en_1714",
+   "tags": [
+    "karma"
+   ],
+   "date": "2026-12-08",
+   "v": {
+    "en": {
+     "id": 1714,
+     "t": "Karthigai Amavasai Pitru Thila Homam & Tarpanam (Sacred Go-Seva)",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796019418737-383459.webp"
+    }
+   }
+  },
+  {
    "key": "hi_1605",
    "tags": [
     "karma"
@@ -1521,6 +1509,18 @@
      "id": 1651,
      "t": "வைகுண்ட ஏகாதசி சிறப்பு மகா சுதர்சன ஹோமம்",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795582172350-55580.webp"
+    }
+   }
+  },
+  {
+   "key": "te_1713",
+   "tags": [],
+   "date": "2026-12-20",
+   "v": {
+    "te": {
+     "id": 1713,
+     "t": "1,008 కలశాలతో సహస్ర కుంభాభిషేకం మరియు మహా సుదర్శన నారసింహ హోమం",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796019358110-959619.webp"
     }
    }
   },
