@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-01",
- "validUntil": "2026-12-01",
+ "updated": "2026-12-02",
+ "validUntil": "2026-12-02",
  "pujas": [
   {
    "key": "en_1541",
@@ -721,6 +721,20 @@
    }
   },
   {
+   "key": "en_1807",
+   "tags": [
+    "shiva"
+   ],
+   "date": "2026-12-07",
+   "v": {
+    "en": {
+     "id": 1807,
+     "t": "Rudrabhishekam to Parthiva Shiva Lingam and Aghora Rudra Pashupata Homam in Rameswaram – Performed with Your Name and Gotram!",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796201762134-542306.webp"
+    }
+   }
+  },
+  {
    "key": "hi_1603",
    "tags": [
     "health",
@@ -775,18 +789,6 @@
      "id": 1661,
      "t": "ರಾಮೇಶ್ವರ ಕ್ಷೇತ್ರದಲ್ಲಿ ಪಾರ್ಥಿವ ಶಿವಲಿಂಗಗಳಿಗೆ ರುದ್ರಾಭಿಷೇಕ ಮತ್ತು ಅಘೋರ ರುದ್ರ ಪಾಶುಪತ ಹೋಮ",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796118506657-890473.webp"
-    }
-   }
-  },
-  {
-   "key": "kn_1689",
-   "tags": [],
-   "date": "2026-12-07",
-   "v": {
-    "kn": {
-     "id": 1689,
-     "t": "ಕಡಲೆಕಾಯಿ ಪರಿಷೆ ದೊಡ್ಡ ಬಸವಣ್ಣ ಸೇವೆ ಮತ್ತು ನಂದಿ ಅಭಿಷೇಕ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795698211940-869575.webp"
     }
    }
   },
@@ -956,6 +958,20 @@
    }
   },
   {
+   "key": "en_1814",
+   "tags": [
+    "property"
+   ],
+   "date": "2026-12-08",
+   "v": {
+    "en": {
+     "id": 1814,
+     "t": "Maa Kamakhya-Hanumat Mahayagya for the Resolution of Land and Property Disputes",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796217495639-91689.webp"
+    }
+   }
+  },
+  {
    "key": "hi_1600",
    "tags": [
     "protection"
@@ -1021,6 +1037,20 @@
      "id": 1675,
      "t": "भौमवती अमावस्या महामुहूर्त: 7,000 मंगल ग्रह शांति मंत्र जाप एवं हनुमान सुरक्षा महा-हवन",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795671609720-811147.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_1813",
+   "tags": [
+    "property"
+   ],
+   "date": "2026-12-08",
+   "v": {
+    "hi": {
+     "id": 1813,
+     "t": "भूमि-संपत्ति विवाद निवारण मां कामाख्या-हनुमत महायज्ञ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796216401787-487217.webp"
     }
    }
   },
@@ -1119,18 +1149,6 @@
    }
   },
   {
-   "key": "kn_1692",
-   "tags": [],
-   "date": "2026-12-09",
-   "v": {
-    "kn": {
-     "id": 1692,
-     "t": "ಹಯಗ್ರೀವ ವಿದ್ಯಾ ಸಿದ್ಧಿ ಹೋಮ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795760425999-226729.webp"
-    }
-   }
-  },
-  {
    "key": "ta_1709",
    "tags": [
     "obstacles"
@@ -1153,20 +1171,6 @@
      "id": 1772,
      "t": "Guru Ganapathi Homam",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796129357798-984774.webp"
-    }
-   }
-  },
-  {
-   "key": "kn_1676",
-   "tags": [
-    "money"
-   ],
-   "date": "2026-12-10",
-   "v": {
-    "kn": {
-     "id": 1676,
-     "t": "ಐಶ್ವರ್ಯ ಮಹಾಲಕ್ಷ್ಮೀ ಕುಂಕುಮಾರ್ಚನೆ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795672564088-561199.webp"
     }
    }
   },
@@ -1211,6 +1215,34 @@
    }
   },
   {
+   "key": "en_1809",
+   "tags": [
+    "shani"
+   ],
+   "date": "2026-12-11",
+   "v": {
+    "en": {
+     "id": 1809,
+     "t": "Shani Vakra Nivarthi & Guru Vakragati Special Transit 2026",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796203516048-256736.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_1804",
+   "tags": [
+    "shani"
+   ],
+   "date": "2026-12-11",
+   "v": {
+    "hi": {
+     "id": 1804,
+     "t": "शनि साढ़े साती पीड़ा शांति महापूजा, शनि तिल-तैलाभिषेक एवं महादशा शांति महापूजा",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796195687714-23061.webp"
+    }
+   }
+  },
+  {
    "key": "kn_1693",
    "tags": [
     "money"
@@ -1225,20 +1257,6 @@
    }
   },
   {
-   "key": "kn_1697",
-   "tags": [
-    "shani"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "kn": {
-     "id": 1697,
-     "t": "ಶನಿ ತೈಲಾಭಿಷೇಕ ಮತ್ತು ಶನಿಗ್ರಹ ಶಾಂತಿ ಹೋಮ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795864738036-963422.webp"
-    }
-   }
-  },
-  {
    "key": "ta_1577",
    "tags": [
     "shani"
@@ -1249,6 +1267,20 @@
      "id": 1577,
      "t": "சனி வக்ர நிவர்த்தி சிறப்பு ஹோமம் & அபிஷேகம்",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795270449689-68568.webp"
+    }
+   }
+  },
+  {
+   "key": "ta_1806",
+   "tags": [
+    "shani"
+   ],
+   "date": "2026-12-11",
+   "v": {
+    "ta": {
+     "id": 1806,
+     "t": "சனி வக்ர நிவர்த்தி & குரு வக்ர கதி சிறப்பு பெயர்ச்சி 2026",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796201533377-522293.webp"
     }
    }
   },
@@ -1322,20 +1354,6 @@
    }
   },
   {
-   "key": "kn_1701",
-   "tags": [
-    "money"
-   ],
-   "date": "2026-12-13",
-   "v": {
-    "kn": {
-     "id": 1701,
-     "t": "ಆದಿತ್ಯ ಹೃದಯ ಸೂರ್ಯ ಆರಾಧನಾ ಹೋಮ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795781555378-48737.webp"
-    }
-   }
-  },
-  {
    "key": "ta_1585",
    "tags": [],
    "date": "2026-12-13",
@@ -1354,8 +1372,22 @@
    "v": {
     "te": {
      "id": 1666,
-     "t": "జ్ఞానం, ఐశ్వర్యం, అదృష్ట వృద్ధికి.. గురుగ్రహ శాంతి హోమం - మీ గోత్రనామాలతో!",
+     "t": "గురు వక్రగతి ప్రతికూల గ్రహ ప్రభావాల నుంచి విముక్తికి గురుగ్రహ శాంతి హోమం",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795606169084-644095.webp"
+    }
+   }
+  },
+  {
+   "key": "ml_1812",
+   "tags": [
+    "marriage"
+   ],
+   "date": "2026-12-14",
+   "v": {
+    "ml": {
+     "id": 1812,
+     "t": "ശ്രീ സ്വയംവര പാർവതി മഹാഹോമം",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796215651073-252114.webp"
     }
    }
   },
@@ -1392,8 +1424,20 @@
    "v": {
     "kn": {
      "id": 1667,
-     "t": "ಸುಬ್ರಹ್ಮಣ್ಯ ಮಹಾ ಅಭಿಷೇಕ ಮತ್ತು ಸರ್ಪದೋಷ ನಿವಾರಣಾ ನಾಗ ಪೂಜೆ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795606600101-713888.webp"
+     "t": "ಶತ್ರುನಾಶ ಸುಬ್ರಹ್ಮಣ್ಯ ಮೂಲಮಂತ್ರ ಹೋಮ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796213883259-715058.webp"
+    }
+   }
+  },
+  {
+   "key": "ml_1801",
+   "tags": [],
+   "date": "2026-12-15",
+   "v": {
+    "ml": {
+     "id": 1801,
+     "t": "ചെറുവത്തേരി മേലേ തൃക്കോവിൽ വിശേഷ മുരുകവേൽ ഹോമം",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796186008747-826648.webp"
     }
    }
   },
@@ -1472,6 +1516,18 @@
      "id": 1684,
      "t": "Vaikunta Ekadasi Special Maha Sudarshana Homam",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795687673282-949750.webp"
+    }
+   }
+  },
+  {
+   "key": "kn_1819",
+   "tags": [],
+   "date": "2026-12-20",
+   "v": {
+    "kn": {
+     "id": 1819,
+     "t": "ವೈಕುಂಠ ಏಕಾದಶಿಯ \"ಶ್ರೀ ವಿಷ್ಣು ಸಹಸ್ರನಾಮ ಹೋಮ\"",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796222849578-991103.webp"
     }
    }
   },
