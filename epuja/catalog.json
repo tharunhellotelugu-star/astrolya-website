@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-02",
- "validUntil": "2026-12-02",
+ "updated": "2026-12-04",
+ "validUntil": "2026-12-04",
  "pujas": [
   {
    "key": "en_1541",
@@ -604,7 +604,7 @@
     "te": {
      "id": 1483,
      "t": "రాహుకాల ప్రత్యేక రాహుకేతు శాంతి హోమం - మీ గోత్రనామాలతో!",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795517359442-258734.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796277496730-887970.webp"
     }
    }
   },
@@ -1265,7 +1265,7 @@
    "v": {
     "ta": {
      "id": 1577,
-     "t": "சனி வக்ர நிவர்த்தி சிறப்பு ஹோமம் & அபிஷேகம்",
+     "t": "சனி வக்ர நிவர்த்தி சிறப்பு பரிகார ஹோமம் & அபிஷேகம்",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795270449689-68568.webp"
     }
    }
@@ -1373,7 +1373,7 @@
     "te": {
      "id": 1666,
      "t": "గురు వక్రగతి ప్రతికూల గ్రహ ప్రభావాల నుంచి విముక్తికి గురుగ్రహ శాంతి హోమం",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795606169084-644095.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796270853918-908628.webp"
     }
    }
   },
@@ -1442,6 +1442,20 @@
    }
   },
   {
+   "key": "ml_1829",
+   "tags": [
+    "health"
+   ],
+   "date": "2026-12-15",
+   "v": {
+    "ml": {
+     "id": 1829,
+     "t": "ശ്രീ മഹാമൃത്യുഞ്ജയ ഹോമം",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796303920045-238806.webp"
+    }
+   }
+  },
+  {
    "key": "ta_1634",
    "tags": [],
    "date": "2026-12-15",
@@ -1462,6 +1476,18 @@
      "id": 1665,
      "t": "వల్లీ దేవసేన సమేత సుబ్రహ్మణ్య కల్యాణం",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795605187117-419040.webp"
+    }
+   }
+  },
+  {
+   "key": "te_1832",
+   "tags": [],
+   "date": "2026-12-15",
+   "v": {
+    "te": {
+     "id": 1832,
+     "t": "శత్రుసంహార సుబ్రహ్మణ్య త్రిశతీ మహా హోమం",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796305464682-610088.webp"
     }
    }
   },
@@ -1508,18 +1534,6 @@
    }
   },
   {
-   "key": "en_1684",
-   "tags": [],
-   "date": "2026-12-20",
-   "v": {
-    "en": {
-     "id": 1684,
-     "t": "Vaikunta Ekadasi Special Maha Sudarshana Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795687673282-949750.webp"
-    }
-   }
-  },
-  {
    "key": "kn_1819",
    "tags": [],
    "date": "2026-12-20",
@@ -1538,8 +1552,8 @@
    "v": {
     "ta": {
      "id": 1651,
-     "t": "வைகுண்ட ஏகாதசி சிறப்பு மகா சுதர்சன ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795582172350-55580.webp"
+     "t": "வைகுண்ட ஏகாதசி சிறப்பு மஹா சுதர்சன ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796292322686-448895.webp"
     }
    }
   },
@@ -1550,8 +1564,44 @@
    "v": {
     "te": {
      "id": 1713,
-     "t": "1008 కలశాలతో సహస్ర కలశాభిషేకం మరియు సుదర్శన మహా హోమం",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796108685899-957224.webp"
+     "t": "1008 కలశాలతో కలశాభిషేకం మరియు సుదర్శన నరసింహ హోమం",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796271541487-812318.webp"
+    }
+   }
+  },
+  {
+   "key": "te_1827",
+   "tags": [],
+   "date": "2026-12-20",
+   "v": {
+    "te": {
+     "id": 1827,
+     "t": "లక్ష తులసి యాగం మరియు విష్ణు సహస్రనామ పారాయణం",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796301863146-59007.webp"
+    }
+   }
+  },
+  {
+   "key": "te_1828",
+   "tags": [],
+   "date": "2026-12-20",
+   "v": {
+    "te": {
+     "id": 1828,
+     "t": "వైకుంఠ ఏకాదశి పర్వదినాన 1,008 కలశాలతో సహస్ర కలశాభిషేకం",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796302718437-220131.webp"
+    }
+   }
+  },
+  {
+   "key": "te_1831",
+   "tags": [],
+   "date": "2026-12-20",
+   "v": {
+    "te": {
+     "id": 1831,
+     "t": "రుణవిమోచన సుదర్శన నారసింహ హోమం",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796304962439-914172.webp"
     }
    }
   },
