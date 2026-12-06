@@ -1,342 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-05",
- "validUntil": "2026-12-05",
+ "updated": "2026-12-06",
+ "validUntil": "2026-12-06",
  "pujas": [
-  {
-   "key": "en_1480",
-   "tags": [
-    "rahu_ketu"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "en": {
-     "id": 1480,
-     "t": "Maha Rahu-Ketu Transit Special Homam & Abhishekam (Thirunageswaram)",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795251048005-11834.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1514",
-   "tags": [
-    "rahu_ketu"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "en": {
-     "id": 1514,
-     "t": "Rahu Mahagochar Special: 18,000 Rahu Mool Mantra Jaap and Dashansh Havan (Sampoorna Rahu Shanti Anushthan)",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795085443221-640384.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1518",
-   "tags": [
-    "rahu_ketu",
-    "shiva"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "en": {
-     "id": 1518,
-     "t": "Rahu-Ketu Grand Transit Special: Rahu-Ketu Peace Puja & Shiv Rudrabhishek (For All 12 Zodiac Signs)",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795091722796-36818.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1584",
-   "tags": [
-    "shani"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "en": {
-     "id": 1584,
-     "t": "Shani Sade Sati, Dhaiya and Mahadasha Shanti Maha Puja and Shani Til-Tailabhishek",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795410702692-214131.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1588",
-   "tags": [
-    "rahu_ketu",
-    "health",
-    "shiva"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "en": {
-     "id": 1588,
-     "t": "Singh, Makar and Vrishchik Rashi Special: Rahu Gochar Mahamrityunjay Rudrabhishek and Shanti Anushthan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795412319359-84243.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1591",
-   "tags": [
-    "rahu_ketu",
-    "shiva"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "en": {
-     "id": 1591,
-     "t": "Kaal Sarp Dosh Shanti Puja and Rahu-Ketu Shanti Rudrabhishek",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795415254382-858248.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1593",
-   "tags": [
-    "rahu_ketu",
-    "navagraha"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "en": {
-     "id": 1593,
-     "t": "Rahu-Ketu Gochar Navgrah Shanti and Griha-Kalesh Nashak Mahayagya",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795418019144-44855.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1597",
-   "tags": [
-    "rahu_ketu"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "en": {
-     "id": 1597,
-     "t": "Rahu Gochar Special: Shri Goga Ji Archana and Kaal Sarp Shanti Maha Puja",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795426894328-709806.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1599",
-   "tags": [
-    "shani",
-    "rahu_ketu"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "en": {
-     "id": 1599,
-     "t": "23,000 Shani Mool Mantra Jaap and 18,000 Rahu Mool Mantra Jaap",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795429917301-23751.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1648",
-   "tags": [
-    "rahu_ketu",
-    "shiva"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "en": {
-     "id": 1648,
-     "t": "Srikalahasti Kaal Sarp Dosh Nivaran Havan and Paithani Rahu-Ketu Peeda Shanti Rudrabhishek",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795519380778-156467.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1513",
-   "tags": [
-    "rahu_ketu"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "hi": {
-     "id": 1513,
-     "t": "राहु महागोचर विशेष: 18,000 राहु मूल मंत्र जाप एवं दशांश हवन (संपूर्ण राहु शांति अनुष्ठान)",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795084436295-154243.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1517",
-   "tags": [
-    "rahu_ketu",
-    "shiva"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "hi": {
-     "id": 1517,
-     "t": "राहु-केतु महागोचर विशेष: राहु-केतु पीड़ा शांति पूजा एवं शिव रुद्राभिषेक (सभी 12 राशियों के लिए)",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795090935980-370632.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1582",
-   "tags": [
-    "shani"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "hi": {
-     "id": 1582,
-     "t": "शनि साढ़े साती, ढैय्या व महादशा शांति महापूजा एवं शनि तिल तैलाभिषेक",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795409551208-64699.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1586",
-   "tags": [
-    "rahu_ketu",
-    "health",
-    "shiva"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "hi": {
-     "id": 1586,
-     "t": "सिंह, मकर व वृश्चिक राशि विशेष: राहु गोचर महामृत्युंजय रुद्राभिषेक एवं शांति अनुष्ठान",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795411598955-294207.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1589",
-   "tags": [
-    "rahu_ketu",
-    "shiva"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "hi": {
-     "id": 1589,
-     "t": "कालसर्प दोष शांति पूजा एवं राहु-केतु शांति रुद्राभिषेक",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795414718699-360709.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1592",
-   "tags": [
-    "rahu_ketu",
-    "navagraha"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "hi": {
-     "id": 1592,
-     "t": "राहु-केतु गोचर नवग्रह शांति एवं ग्रह-कलेश नाशक महायज्ञ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795417103163-3504.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1596",
-   "tags": [
-    "rahu_ketu"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "hi": {
-     "id": 1596,
-     "t": "राहु गोचर विशेष: श्री गोगा जी अर्चना एवं कालसर्प शांति महापूजा",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795425885145-821561.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1598",
-   "tags": [
-    "shani",
-    "rahu_ketu"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "hi": {
-     "id": 1598,
-     "t": "23,000 शनि मूल मंत्र जाप एवं 18,000 राहु मूल मंत्र जाप",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795428881896-723448.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1646",
-   "tags": [
-    "rahu_ketu",
-    "shiva"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "hi": {
-     "id": 1646,
-     "t": "श्रीकालाहस्ती कालसर्प दोष निवारण हवन एवं पैठाणी राहु-केतु पीड़ा शांति रुद्राभिषेक",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795518492797-824785.webp"
-    }
-   }
-  },
-  {
-   "key": "ml_1704",
-   "tags": [
-    "rahu_ketu"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "ml": {
-     "id": 1704,
-     "t": "മഹാ രാഹു-കേതു രാശിമാറ്റ വിശേഷ ഹോമം & അഭിഷേകം (തിരുനാഗേശ്വരം)",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795856268303-375924.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1568",
-   "tags": [
-    "rahu_ketu"
-   ],
-   "date": "2026-12-05",
-   "v": {
-    "ta": {
-     "id": 1568,
-     "t": "மஹா ராகு-கேது பெயர்ச்சி சிறப்பு ஹோமம் & அபிஷேகம் (திருநாகேஸ்வரம்)",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795247521867-683899.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1767",
-   "tags": [],
-   "date": "2026-12-06",
-   "v": {
-    "en": {
-     "id": 1767,
-     "t": "Surya Ganapathi Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796121005022-509105.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1727",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2026-12-06",
-   "v": {
-    "ta": {
-     "id": 1727,
-     "t": "சூரிய கணபதி ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796044064296-310318.webp"
-    }
-   }
-  },
   {
    "key": "en_1604",
    "tags": [
@@ -957,6 +623,20 @@
    }
   },
   {
+   "key": "en_1856",
+   "tags": [
+    "shani"
+   ],
+   "date": "2026-12-11",
+   "v": {
+    "en": {
+     "id": 1856,
+     "t": "Shani Sade Sati (Aries, Pisces and Aquarius) Dosh Shanti Mahapuja",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796483526138-447787.webp"
+    }
+   }
+  },
+  {
    "key": "hi_1804",
    "tags": [
     "shani"
@@ -967,6 +647,63 @@
      "id": 1804,
      "t": "शनि साढ़े साती पीड़ा शांति महापूजा, शनि तिल-तैलाभिषेक एवं महादशा शांति महापूजा",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796195687714-23061.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_1855",
+   "tags": [
+    "shani"
+   ],
+   "date": "2026-12-11",
+   "v": {
+    "hi": {
+     "id": 1855,
+     "t": "शनि साढ़े साती (मेष, मीन एवं कुंभ राशि) दोष शांति महापूजा",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796482874178-908297.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_1861",
+   "tags": [
+    "shani"
+   ],
+   "date": "2026-12-11",
+   "v": {
+    "hi": {
+     "id": 1861,
+     "t": "मूलांक 8 विशेष: शनि सर्व पीड़ा शांति महापूजा",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796486135639-994612.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_1864",
+   "tags": [
+    "shani",
+    "obstacles"
+   ],
+   "date": "2026-12-11",
+   "v": {
+    "hi": {
+     "id": 1864,
+     "t": "शनि मार्गी विशेष: 23,000 शनि मूल मंत्र जाप, शनि तिल तेलाभिषेक एवं संकटमोचन हनुमान अष्टक पाठ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796487332996-338100.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_1865",
+   "tags": [
+    "money"
+   ],
+   "date": "2026-12-11",
+   "v": {
+    "hi": {
+     "id": 1865,
+     "t": "धनप्राप्ति कनकधारा स्तोत्र पाठ, अष्टलक्ष्मी पूजन एवं लक्ष्मी-कुबेर ऋण मुक्ति यज्ञ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796499508708-296642.webp"
     }
    }
   },
@@ -1139,6 +876,18 @@
    }
   },
   {
+   "key": "en_1767",
+   "tags": [],
+   "date": "2026-12-13",
+   "v": {
+    "en": {
+     "id": 1767,
+     "t": "Surya Ganapathi Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796121005022-509105.webp"
+    }
+   }
+  },
+  {
    "key": "ta_1585",
    "tags": [],
    "date": "2026-12-13",
@@ -1151,6 +900,20 @@
    }
   },
   {
+   "key": "ta_1727",
+   "tags": [
+    "obstacles"
+   ],
+   "date": "2026-12-13",
+   "v": {
+    "ta": {
+     "id": 1727,
+     "t": "சூரிய கணபதி ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796044064296-310318.webp"
+    }
+   }
+  },
+  {
    "key": "te_1666",
    "tags": [],
    "date": "2026-12-13",
@@ -1159,6 +922,21 @@
      "id": 1666,
      "t": "గురు వక్రగతి ప్రతికూల గ్రహ ప్రభావాల నుంచి విముక్తికి గురుగ్రహ శాంతి హోమం",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796270853918-908628.webp"
+    }
+   }
+  },
+  {
+   "key": "en_1853",
+   "tags": [
+    "protection",
+    "shiva"
+   ],
+   "date": "2026-12-14",
+   "v": {
+    "en": {
+     "id": 1853,
+     "t": "Sarva Kashta Mukti Maha Rudrabhishek & 108 Belpatra Archana",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796468558512-45051.webp"
     }
    }
   },
@@ -1313,6 +1091,30 @@
      "id": 1850,
      "t": "Seven-Birth Sins Cleansing & Dakshina Kali Stotra Recitation",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796458072701-279051.webp"
+    }
+   }
+  },
+  {
+   "key": "en_1852",
+   "tags": [],
+   "date": "2026-12-20",
+   "v": {
+    "en": {
+     "id": 1852,
+     "t": "1008 Kalashabhishekam and Sudarshana Narasimha Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796466275234-141999.webp"
+    }
+   }
+  },
+  {
+   "key": "kn_1854",
+   "tags": [],
+   "date": "2026-12-20",
+   "v": {
+    "kn": {
+     "id": 1854,
+     "t": "ತಿಮ್ಮಪ್ಪನಿಗೆ ಲಕ್ಷ ತುಳಸಿ ಅರ್ಚನೆ ಮತ್ತು 1,008 ಕಳಶಾಭಿಷೇಕ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796476132217-552908.webp"
     }
    }
   },
