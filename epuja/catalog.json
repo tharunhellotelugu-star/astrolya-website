@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-06",
- "validUntil": "2026-12-06",
+ "updated": "2026-12-07",
+ "validUntil": "2026-12-07",
  "pujas": [
   {
    "key": "en_1604",
@@ -48,47 +48,6 @@
    }
   },
   {
-   "key": "en_1770",
-   "tags": [],
-   "date": "2026-12-07",
-   "v": {
-    "en": {
-     "id": 1770,
-     "t": "Chandramouli Ganapathi Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796123044763-270509.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1771",
-   "tags": [
-    "health",
-    "shiva"
-   ],
-   "date": "2026-12-07",
-   "v": {
-    "en": {
-     "id": 1771,
-     "t": "Maha Mrityunjaya Jaap & Maharudrabhishek at Shri Trimbakeshwar Kshetra",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796126921654-487990.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1807",
-   "tags": [
-    "shiva"
-   ],
-   "date": "2026-12-07",
-   "v": {
-    "en": {
-     "id": 1807,
-     "t": "Rudrabhishekam to Parthiva Shiva Lingam and Aghora Rudra Pashupata Homam in Rameswaram – Performed with Your Name and Gotram!",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796201762134-542306.webp"
-    }
-   }
-  },
-  {
    "key": "hi_1603",
    "tags": [
     "health",
@@ -129,62 +88,6 @@
      "id": 1657,
      "t": "मासिक शिवरात्रि स्पेशल: एकलिंग जी महाराज रुद्राभिषेक एवं रुद्र हवन",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795590863503-745275.webp"
-    }
-   }
-  },
-  {
-   "key": "kn_1661",
-   "tags": [
-    "shiva"
-   ],
-   "date": "2026-12-07",
-   "v": {
-    "kn": {
-     "id": 1661,
-     "t": "ರಾಮೇಶ್ವರ ಕ್ಷೇತ್ರದಲ್ಲಿ ಪಾರ್ಥಿವ ಶಿವಲಿಂಗಗಳಿಗೆ ರುದ್ರಾಭಿಷೇಕ ಮತ್ತು ಅಘೋರ ರುದ್ರ ಪಾಶುಪತ ಹೋಮ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796394148447-249005.webp"
-    }
-   }
-  },
-  {
-   "key": "ml_1725",
-   "tags": [
-    "shiva"
-   ],
-   "date": "2026-12-07",
-   "v": {
-    "ml": {
-     "id": 1725,
-     "t": "രാമേശ്വരം വിശേഷ പാർത്ഥിവ ശിവലിംഗ മഹാ രുദ്രാഭിഷേകവും അഘോര രുദ്ര പാശുപത ഹോമം",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796450653142-635056.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1723",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2026-12-07",
-   "v": {
-    "ta": {
-     "id": 1723,
-     "t": "சந்திரமௌலி கணபதி ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796041479811-882967.webp"
-    }
-   }
-  },
-  {
-   "key": "te_1478",
-   "tags": [
-    "shiva"
-   ],
-   "date": "2026-12-07",
-   "v": {
-    "te": {
-     "id": 1478,
-     "t": "రామేశ్వరంలో పార్థివ శివలింగానికి రుద్రాభిషేకం మరియు అఘోర రుద్ర పాశుపత హోమం - మీ గోత్రనామాలతో!",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1794917688956-799219.webp"
     }
    }
   },
@@ -603,8 +506,8 @@
    "v": {
     "en": {
      "id": 1809,
-     "t": "Shani Vakra Nivarthi & Guru Vakragati Special Transit 2026",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796203516048-256736.webp"
+     "t": "Shani Vakra Nivarthi & Guru Vakragati Special Transit Homams 2026",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796629921929-739573.webp"
     }
    }
   },
@@ -633,6 +536,20 @@
      "id": 1856,
      "t": "Shani Sade Sati (Aries, Pisces and Aquarius) Dosh Shanti Mahapuja",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796483526138-447787.webp"
+    }
+   }
+  },
+  {
+   "key": "en_1885",
+   "tags": [
+    "money"
+   ],
+   "date": "2026-12-11",
+   "v": {
+    "en": {
+     "id": 1885,
+     "t": "Dhanprapti Kanakdhara Stotra Path, Ashtalaxmi Pujan and Laxmi-Kuber Rin Mukti Yagya",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796619296992-723472.webp"
     }
    }
   },
@@ -773,8 +690,8 @@
    "v": {
     "ta": {
      "id": 1806,
-     "t": "சனி வக்ர நிவர்த்தி & குரு வக்ர கதி சிறப்பு பெயர்ச்சி 2026",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796201533377-522293.webp"
+     "t": "சனி வக்ர நிவர்த்தி & குரு வக்ர கதி சிறப்பு பெயர்ச்சி ஹோமங்கள் 2026",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796629816180-636885.webp"
     }
    }
   },
@@ -926,6 +843,18 @@
    }
   },
   {
+   "key": "en_1770",
+   "tags": [],
+   "date": "2026-12-14",
+   "v": {
+    "en": {
+     "id": 1770,
+     "t": "Chandramouli Ganapathi Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796123044763-270509.webp"
+    }
+   }
+  },
+  {
    "key": "en_1853",
    "tags": [
     "protection",
@@ -963,6 +892,20 @@
      "id": 1608,
      "t": "சுயம்வர பார்வதி ஹோமம்",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795440817259-788978.webp"
+    }
+   }
+  },
+  {
+   "key": "ta_1723",
+   "tags": [
+    "obstacles"
+   ],
+   "date": "2026-12-14",
+   "v": {
+    "ta": {
+     "id": 1723,
+     "t": "சந்திரமௌலி கணபதி ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796041479811-882967.webp"
     }
    }
   },
@@ -1041,6 +984,18 @@
    }
   },
   {
+   "key": "en_1888",
+   "tags": [],
+   "date": "2026-12-16",
+   "v": {
+    "en": {
+     "id": 1888,
+     "t": "Maa Smashan Kali Sarbabadhaharini Mahapuja",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796620021415-882268.webp"
+    }
+   }
+  },
+  {
    "key": "ta_1645",
    "tags": [
     "money"
@@ -1115,6 +1070,18 @@
      "id": 1854,
      "t": "ತಿಮ್ಮಪ್ಪನಿಗೆ ಲಕ್ಷ ತುಳಸಿ ಅರ್ಚನೆ ಮತ್ತು 1,008 ಕಳಶಾಭಿಷೇಕ",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796476132217-552908.webp"
+    }
+   }
+  },
+  {
+   "key": "ml_1890",
+   "tags": [],
+   "date": "2026-12-20",
+   "v": {
+    "ml": {
+     "id": 1890,
+     "t": "സഹസ്ര കലശാഭിഷേകവും മഹാ സുദർശന ഹോമവും",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796624492118-748897.webp"
     }
    }
   },
