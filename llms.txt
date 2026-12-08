@@ -1,21 +1,24 @@
 # Astrolya
 
-> Astrolya is a free Vedic astrology app connecting users with real, live astrologers for chat and call consultations, alongside free Kundli (birth chart) generation, daily horoscopes, on-device AI-personalized palm and face reading, tarot, and traditional remedies. Available in English, Hindi, Tamil, Telugu, Kannada and Malayalam.
+> Astrolya is a Vedic astrology app for Android (Google Play: com.astrolya.app) with a free Kundli (birth chart), daily horoscope, Panchang, Muhurat finder and Kundli matching, plus AI astrologer chat that answers from the user's own birth chart and dasha timeline. Also on-device palm and face reading, tarot, remedies, written reports and temple e-puja booking. Available in English, Hindi, Tamil, Telugu, Kannada and Malayalam.
 
 ## About
 
 - [Homepage](https://astrolya.in/): Features, trust & privacy information, supported languages, and FAQ.
+- [Get the app on Google Play](https://play.google.com/store/apps/details?id=com.astrolya.app)
 - [Privacy Policy](https://astrolya.in/privacy-policy.html): What data Astrolya collects and how it's used, including that palm/face photos are analyzed on-device and never uploaded.
 - [Terms of Service](https://astrolya.in/terms-of-service.html)
 
 ## Key facts
 
-- Live astrologers across Vedic Astrology, KP Astrology, Nadi Astrology, Numerology, Tarot, Psychic Reading, Vastu Shastra, Face Reading & Palmistry, and Life Coaching.
-- Free Kundli (birth chart) generation from exact birth date, time and place.
-- Palm and face reading photos are analyzed entirely on-device; the photo itself is never uploaded to any server - only derived measurements are used to generate the reading.
-- Kundli matching (Guna Milan / Ashtakoot Milan) for marriage compatibility, with full astrologer interpretation beyond the raw score.
-- Payments are processed through Google Play Billing; Astrolya never sees card details.
-- Available in 6 languages: English, Hindi, Tamil, Telugu, Kannada, Malayalam.
+- Astrolya's astrologers are AI astrologers, each clearly labelled "AI" in the app; they are not human astrologers. Specialties: Vedic, KP, Nadi, Numerology, Tarot, Psychic Reading, Vastu, Face Reading & Palmistry, and Life Coaching.
+- The AI answers from a chart calculated first: planet positions from Astronomy Engine (about 1 arcminute accuracy), Lahiri ayanamsa, Vimshottari Mahadasha/Antardasha with dates. Any AI reply can be reported from inside the chat.
+- Free: Kundli (birth chart), daily horoscope, Panchang, Muhurat finder, Kundli matching (Guna Milan / Ashtakoot) with a partner invite link.
+- Paid: AI astrologer chat per minute from an in-app wallet; detailed written reports (career, marriage, health, finance, kundli, baby name) and topic chat packages as one-time Google Play purchases.
+- Palm and face reading photos are analyzed entirely on-device; the photo itself is never uploaded - only derived measurements are used.
+- Payments go through Google Play Billing; Astrolya never sees card details.
+- Content is for guidance and entertainment, not medical, legal or financial advice.
+- Languages: English, Hindi, Tamil, Telugu, Kannada, Malayalam (the whole app, including chat).
 
 ## Blog (astrology guides)
 
