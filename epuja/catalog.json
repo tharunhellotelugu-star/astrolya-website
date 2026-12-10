@@ -1,34 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-09",
- "validUntil": "2026-12-09",
+ "updated": "2026-12-10",
+ "validUntil": "2026-12-10",
  "pujas": [
-  {
-   "key": "en_1772",
-   "tags": [],
-   "date": "2026-12-10",
-   "v": {
-    "en": {
-     "id": 1772,
-     "t": "Guru Ganapathi Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796129357798-984774.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1728",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2026-12-10",
-   "v": {
-    "ta": {
-     "id": 1728,
-     "t": "குரு கணபதி ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796044900031-127297.webp"
-    }
-   }
-  },
   {
    "key": "en_1578",
    "tags": [],
@@ -544,6 +518,32 @@
    }
   },
   {
+   "key": "en_2120",
+   "tags": [
+    "marriage"
+   ],
+   "date": "2026-12-14",
+   "v": {
+    "en": {
+     "id": 2120,
+     "t": "Triyuginarayan Shighra Vivah & Sukhi Vaivahik Jivan Anushthan",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796899244459-258596.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2124",
+   "tags": [],
+   "date": "2026-12-14",
+   "v": {
+    "en": {
+     "id": 2124,
+     "t": "Kaalsarp Shanti Mahapuja",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796907505026-996362.webp"
+    }
+   }
+  },
+  {
    "key": "hi_1911",
    "tags": [
     "protection"
@@ -625,6 +625,20 @@
      "id": 2075,
      "t": "16 सोमवार पंचामृत रुद्राभिषेक",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1792409581145-814242.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2116",
+   "tags": [
+    "marriage"
+   ],
+   "date": "2026-12-14",
+   "v": {
+    "hi": {
+     "id": 2116,
+     "t": "विवाह पंचमी विशेष: त्रियुगीनारायण शीघ्र विवाह एवं सुखी वैवाहिक जीवन अनुष्ठान",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796896579940-410332.webp"
     }
    }
   },
@@ -719,6 +733,20 @@
    }
   },
   {
+   "key": "en_2119",
+   "tags": [
+    "protection"
+   ],
+   "date": "2026-12-15",
+   "v": {
+    "en": {
+     "id": 2119,
+     "t": "Shatru Dosha Nivarana Maha Subramanya Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796899035120-553542.webp"
+    }
+   }
+  },
+  {
    "key": "hi_2037",
    "tags": [
     "obstacles"
@@ -740,7 +768,7 @@
     "kn": {
      "id": 1667,
      "t": "ಶತ್ರುನಾಶ ಸುಬ್ರಹ್ಮಣ್ಯ ಮೂಲಮಂತ್ರ ಹೋಮ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796808720145-702630.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796878336360-825074.webp"
     }
    }
   },
@@ -752,7 +780,21 @@
     "kn": {
      "id": 2083,
      "t": "ನಾಗ ಪ್ರತಿಷ್ಠಾಪನೆ ಮತ್ತು ಆಶ್ಲೇಷಾ ಬಲಿ ಪೂಜೆ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796812828036-1496.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796878398456-316211.webp"
+    }
+   }
+  },
+  {
+   "key": "kn_2112",
+   "tags": [
+    "marriage"
+   ],
+   "date": "2026-12-15",
+   "v": {
+    "kn": {
+     "id": 2112,
+     "t": "ಶ್ರೀ ವಲ್ಲೀ ಮತ್ತು ದೇವಸೇನಾ ಸಮೇತ ಸುಬ್ರಹ್ಮಣ್ಯ ಸ್ವಾಮಿ ಕಲ್ಯಾಣೋತ್ಸವ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796886225328-613221.webp"
     }
    }
   },
@@ -769,6 +811,18 @@
    }
   },
   {
+   "key": "ml_2115",
+   "tags": [],
+   "date": "2026-12-15",
+   "v": {
+    "ml": {
+     "id": 2115,
+     "t": "ശത്രുദോഷ നിവാരണ മഹാ സുബ്രഹ്മണ്യ ഹോമം",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796886170012-853047.webp"
+    }
+   }
+  },
+  {
    "key": "ta_1634",
    "tags": [],
    "date": "2026-12-15",
@@ -776,7 +830,7 @@
     "ta": {
      "id": 1634,
      "t": "கார்த்திகை மஹா சத்ரு சம்ஹார ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795501212830-615252.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796907485861-429719.webp"
     }
    }
   },
@@ -933,6 +987,18 @@
    }
   },
   {
+   "key": "en_1772",
+   "tags": [],
+   "date": "2026-12-17",
+   "v": {
+    "en": {
+     "id": 1772,
+     "t": "Guru Ganapathi Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796129357798-984774.webp"
+    }
+   }
+  },
+  {
    "key": "en_1960",
    "tags": [
     "protection"
@@ -986,6 +1052,20 @@
    }
   },
   {
+   "key": "en_2109",
+   "tags": [
+    "money"
+   ],
+   "date": "2026-12-17",
+   "v": {
+    "en": {
+     "id": 2109,
+     "t": "Maa Mahalakshmi Kripa & Sukha Samriddhi Puja",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796881936848-412642.webp"
+    }
+   }
+  },
+  {
    "key": "hi_1959",
    "tags": [
     "protection"
@@ -1035,6 +1115,20 @@
      "id": 2055,
      "t": "अंतिम दुर्गाष्टमी शक्तिपीठ महासंगम: कालीघाट 10 महाविद्या पूजन एवं विंध्याचल नवचंडी हवन",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796762501806-638787.webp"
+    }
+   }
+  },
+  {
+   "key": "ta_1728",
+   "tags": [
+    "obstacles"
+   ],
+   "date": "2026-12-17",
+   "v": {
+    "ta": {
+     "id": 1728,
+     "t": "குரு கணபதி ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796044900031-127297.webp"
     }
    }
   },
@@ -1270,18 +1364,6 @@
    }
   },
   {
-   "key": "en_2074",
-   "tags": [],
-   "date": "2026-12-20",
-   "v": {
-    "en": {
-     "id": 2074,
-     "t": "Mokshada Ekadashi Special: Shri Hari Vishnu (Venkateswara Swamy) Sahasra Kalash Abhishek & Maha Havan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796759627456-301581.webp"
-    }
-   }
-  },
-  {
    "key": "hi_2019",
    "tags": [
     "karma"
@@ -1353,7 +1435,7 @@
     "kn": {
      "id": 1854,
      "t": "ತಿಮ್ಮಪ್ಪನಿಗೆ ಲಕ್ಷ ತುಳಸಿ ಅರ್ಚನೆ ಮತ್ತು 1,008 ಕಳಶಾಭಿಷೇಕ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796719614992-119098.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796882353929-753427.webp"
     }
    }
   },
@@ -1570,6 +1652,18 @@
    }
   },
   {
+   "key": "kn_2110",
+   "tags": [],
+   "date": "2026-12-23",
+   "v": {
+    "kn": {
+     "id": 2110,
+     "t": "ಶ್ರೀ ಗುರುದತ್ತಾತ್ರೇಯ ಹೋಮ ಮತ್ತು ನಿರ್ಗುಣ ಪಾದುಕಾ ಪೂಜೆ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796883837824-492596.webp"
+    }
+   }
+  },
+  {
    "key": "te_1694",
    "tags": [],
    "date": "2026-12-23",
@@ -1611,6 +1705,18 @@
    }
   },
   {
+   "key": "kn_1669",
+   "tags": [],
+   "date": "2026-12-26",
+   "v": {
+    "kn": {
+     "id": 1669,
+     "t": "21,000 ಗರಿಕೆ ಅರ್ಚನೆ ಮತ್ತು 1,008 ಮೋದಕ ನೈವೇದ್ಯ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796902548919-34677.webp"
+    }
+   }
+  },
+  {
    "key": "kn_1840",
    "tags": [
     "shani"
@@ -1620,7 +1726,7 @@
     "kn": {
      "id": 1840,
      "t": "ಶನಿ ಶಾಂತಿ ಮತ್ತು ದೋಷ ನಿವಾರಣಾ ಹೋಮ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796813031774-463826.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796877823627-43956.webp"
     }
    }
   },
@@ -1727,6 +1833,32 @@
      "id": 1670,
      "t": "கிருஷ்ணபட்ச பஞ்சமி ஸ்ரீ மகா வாராஹி ஹோமம்",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795611544731-874454.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2085",
+   "tags": [],
+   "date": "2026-12-29",
+   "v": {
+    "en": {
+     "id": 2085,
+     "t": "‘Sarva Manokamna Purti’ Guhyakali Maha Yajna",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796830869388-72101.webp"
+    }
+   }
+  },
+  {
+   "key": "kn_2129",
+   "tags": [
+    "navagraha"
+   ],
+   "date": "2026-12-29",
+   "v": {
+    "kn": {
+     "id": 2129,
+     "t": "ನವಧಾನ್ಯ ದಾನ ಮತ್ತು ಸೂರ್ಯಾದಿ ನವಗ್ರಹ ಶಾಂತಿ ಪೂಜೆ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796910363265-48274.webp"
     }
    }
   }
