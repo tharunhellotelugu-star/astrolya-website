@@ -1,274 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-10",
- "validUntil": "2026-12-10",
+ "updated": "2026-12-11",
+ "validUntil": "2026-12-11",
  "pujas": [
-  {
-   "key": "en_1578",
-   "tags": [],
-   "date": "2026-12-11",
-   "v": {
-    "en": {
-     "id": 1578,
-     "t": "Sani Special Parihar Homam & Abhishekam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796793711354-127139.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1764",
-   "tags": [
-    "money"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "en": {
-     "id": 1764,
-     "t": "Lakshmi Ganapathi Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796119313191-325332.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1809",
-   "tags": [
-    "shani"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "en": {
-     "id": 1809,
-     "t": "Shani Vakra Nivarthi & Guru Vakragati Special Transit Homams 2026",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796629921929-739573.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1825",
-   "tags": [
-    "shani"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "en": {
-     "id": 1825,
-     "t": "Shani Sade Sati Relief Mahapuja, Shani Til-Tel Abhishek and Mahadasha Shanti Mahapuja",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796392090619-976576.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1856",
-   "tags": [
-    "shani"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "en": {
-     "id": 1856,
-     "t": "Shani Sade Sati (Aries, Pisces and Aquarius) Dosh Shanti Mahapuja",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796483526138-447787.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1885",
-   "tags": [
-    "money"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "en": {
-     "id": 1885,
-     "t": "Dhanprapti Kanakdhara Stotra Path, Ashtalaxmi Pujan and Laxmi-Kuber Rin Mukti Yagya",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796619296992-723472.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1687",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "hi": {
-     "id": 1687,
-     "t": "भूत-प्रेत, तांत्रिक बाधा, काला जादू, नजर दोष निवारण हेतु विशेष संकटमोचन अनुष्ठान",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795692303234-112618.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1804",
-   "tags": [
-    "shani"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "hi": {
-     "id": 1804,
-     "t": "शनि मार्गी विशेष: शनि साढ़े साती पीड़ा शांति महापूजा, शनि तिल-तैलाभिषेक एवं महादशा शांति महापूजा",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796195687714-23061.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1855",
-   "tags": [
-    "shani"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "hi": {
-     "id": 1855,
-     "t": "शनि साढ़े साती (मेष, मीन एवं कुंभ राशि) दोष शांति महापूजा",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796482874178-908297.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1861",
-   "tags": [
-    "shani"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "hi": {
-     "id": 1861,
-     "t": "मूलांक 8 विशेष: शनि सर्व पीड़ा शांति महापूजा",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796486135639-994612.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1864",
-   "tags": [
-    "shani",
-    "obstacles"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "hi": {
-     "id": 1864,
-     "t": "शनि मार्गी विशेष: 23,000 शनि मूल मंत्र जाप, शनि तिल तेलाभिषेक एवं संकटमोचन हनुमान अष्टक पाठ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796487332996-338100.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1865",
-   "tags": [
-    "money"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "hi": {
-     "id": 1865,
-     "t": "धनप्राप्ति कनकधारा स्तोत्र पाठ, अष्टलक्ष्मी पूजन एवं लक्ष्मी-कुबेर ऋण मुक्ति यज्ञ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796499508708-296642.webp"
-    }
-   }
-  },
-  {
-   "key": "kn_1693",
-   "tags": [
-    "money"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "kn": {
-     "id": 1693,
-     "t": "ಮಹಾಲಕ್ಷ್ಮೀ ಆರಾಧನಾ ಹೋಮ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796797640983-767203.webp"
-    }
-   }
-  },
-  {
-   "key": "ml_1729",
-   "tags": [
-    "money"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "ml": {
-     "id": 1729,
-     "t": "ചന്ദ്രദർശന വിശേഷ ഐശ്വര്യ മഹാലക്ഷ്മി പൂജ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796045016742-842926.webp"
-    }
-   }
-  },
-  {
-   "key": "ml_1838",
-   "tags": [
-    "shani"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "ml": {
-     "id": 1838,
-     "t": "ശനി വക്രനിർവൃതി വിശേഷ ഹോമവും അഭിഷേകവും",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796365326928-186552.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1577",
-   "tags": [
-    "shani"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "ta": {
-     "id": 1577,
-     "t": "சனி பரிகார சிறப்பு ஹோமம் & அபிஷேகம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796792724732-433659.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1720",
-   "tags": [
-    "money",
-    "obstacles"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "ta": {
-     "id": 1720,
-     "t": "லட்சுமி கணபதி ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796036548628-967161.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1806",
-   "tags": [
-    "shani"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "ta": {
-     "id": 1806,
-     "t": "சனி வக்ர நிவர்த்தி & குரு வக்ர கதி சிறப்பு பெயர்ச்சி ஹோமங்கள் 2026",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796629816180-636885.webp"
-    }
-   }
-  },
-  {
-   "key": "te_1647",
-   "tags": [
-    "shani"
-   ],
-   "date": "2026-12-11",
-   "v": {
-    "te": {
-     "id": 1647,
-     "t": "శని తైలాభిషేకం మరియు శనిగ్రహ శాంతి హోమం - మీ గోత్రనామాలతో!",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795519191303-564829.webp"
-    }
-   }
-  },
   {
    "key": "en_1766",
    "tags": [
@@ -540,6 +274,21 @@
      "id": 2124,
      "t": "Kaalsarp Shanti Mahapuja",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796907505026-996362.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2154",
+   "tags": [
+    "protection",
+    "health"
+   ],
+   "date": "2026-12-14",
+   "v": {
+    "en": {
+     "id": 2154,
+     "t": "Mahamrityunjay Jeevan Raksha Kavach Mahahavan",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796982915876-147252.webp"
     }
    }
   },
@@ -819,6 +568,18 @@
      "id": 2115,
      "t": "ശത്രുദോഷ നിവാരണ മഹാ സുബ്രഹ്മണ്യ ഹോമം",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796886170012-853047.webp"
+    }
+   }
+  },
+  {
+   "key": "ml_2152",
+   "tags": [],
+   "date": "2026-12-15",
+   "v": {
+    "ml": {
+     "id": 2152,
+     "t": "വിശേഷ സ്കന്ദ യജ്ഞം",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796909193322-721107.webp"
     }
    }
   },
@@ -1161,6 +922,20 @@
    }
   },
   {
+   "key": "en_1764",
+   "tags": [
+    "money"
+   ],
+   "date": "2026-12-18",
+   "v": {
+    "en": {
+     "id": 1764,
+     "t": "Lakshmi Ganapathi Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796119313191-325332.webp"
+    }
+   }
+  },
+  {
    "key": "en_2068",
    "tags": [
     "money"
@@ -1175,6 +950,20 @@
    }
   },
   {
+   "key": "en_2155",
+   "tags": [
+    "protection"
+   ],
+   "date": "2026-12-18",
+   "v": {
+    "en": {
+     "id": 2155,
+     "t": "Tantra-Mantra Nivaran and Shatru Badha Shanti: Maa Meldi Shabar Mahahavan",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796989164269-849883.webp"
+    }
+   }
+  },
+  {
    "key": "hi_2067",
    "tags": [
     "money"
@@ -1185,6 +974,21 @@
      "id": 2067,
      "t": "धनप्राप्ति कनकधारा स्तोत्र पाठ, अष्टलक्ष्मी पूजन एवं लक्ष्मी-कुबेर ऋण मुक्ति यज्ञ",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796759499022-940754.webp"
+    }
+   }
+  },
+  {
+   "key": "ta_1720",
+   "tags": [
+    "money",
+    "obstacles"
+   ],
+   "date": "2026-12-18",
+   "v": {
+    "ta": {
+     "id": 1720,
+     "t": "லட்சுமி கணபதி ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796036548628-967161.webp"
     }
    }
   },
@@ -1648,6 +1452,20 @@
      "id": 2043,
      "t": "पंचमुखी हनुमान 11 किलो सिंदूर चोला अर्पण, चमेली तेल अभिषेक एवं बजरंग बाण पाठ विशेष पूजा एवं यज्ञ",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796760626474-268402.webp"
+    }
+   }
+  },
+  {
+   "key": "en_1294",
+   "tags": [
+    "obstacles"
+   ],
+   "date": "2026-12-23",
+   "v": {
+    "en": {
+     "id": 1294,
+     "t": "Maa Dipeshwari Mahasiddha Maha Havan for Removal of Obstacles",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796978122340-233476.webp"
     }
    }
   },
