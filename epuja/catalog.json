@@ -1,134 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-12",
- "validUntil": "2026-12-12",
+ "updated": "2026-12-13",
+ "validUntil": "2026-12-13",
  "pujas": [
-  {
-   "key": "en_1587",
-   "tags": [],
-   "date": "2026-12-13",
-   "v": {
-    "en": {
-     "id": 1587,
-     "t": "Guru Vakra Gathi Special Homam & Abhishekam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795501736133-100409.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1767",
-   "tags": [],
-   "date": "2026-12-13",
-   "v": {
-    "en": {
-     "id": 1767,
-     "t": "Surya Ganapathi Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796121005022-509105.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1902",
-   "tags": [],
-   "date": "2026-12-13",
-   "v": {
-    "en": {
-     "id": 1902,
-     "t": "Special Shanti Maha Puja for Severe and Hidden Doshas in the Kundli",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796653847519-472998.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1901",
-   "tags": [],
-   "date": "2026-12-13",
-   "v": {
-    "hi": {
-     "id": 1901,
-     "t": "कुंडली के सबसे घातक और छिपे दोषों की विशेष शांति महापूजा",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796653357144-81269.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1906",
-   "tags": [],
-   "date": "2026-12-13",
-   "v": {
-    "hi": {
-     "id": 1906,
-     "t": "देवगुरु बृहस्पति वक्री शांति पूजा एवं विष्णु-बृहस्पति महायज्ञ (सभी 12 राशि)",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796655745326-678666.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1909",
-   "tags": [
-    "money"
-   ],
-   "date": "2026-12-13",
-   "v": {
-    "hi": {
-     "id": 1909,
-     "t": "वक्री गुरु अशुभ प्रभाव निवारण यज्ञ (कन्या, मकर, मीन, वृषभ व धनु विशेष)",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796656583012-805596.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1911",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-12-13",
-   "v": {
-    "hi": {
-     "id": 1911,
-     "t": "मूलांक 3 विशेष: देवगुरु बृहस्पति वक्री शांति महायज्ञ एवं रक्षा अनुष्ठान (गुरु के स्वामित्व वाली तारीख 3, 12, 21, 30 को जन्मे जातकों के लिए)",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796657970573-389020.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1585",
-   "tags": [],
-   "date": "2026-12-13",
-   "v": {
-    "ta": {
-     "id": 1585,
-     "t": "குரு பரிகார சிறப்பு ஹோமம் & அபிஷேகம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795501305706-507344.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1727",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2026-12-13",
-   "v": {
-    "ta": {
-     "id": 1727,
-     "t": "சூரிய கணபதி ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796044064296-310318.webp"
-    }
-   }
-  },
-  {
-   "key": "te_1666",
-   "tags": [],
-   "date": "2026-12-13",
-   "v": {
-    "te": {
-     "id": 1666,
-     "t": "గురు వక్రగతి ప్రతికూల గ్రహ ప్రభావాల నుంచి విముక్తికి గురుగ్రహ శాంతి హోమం",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796270853918-908628.webp"
-    }
-   }
-  },
   {
    "key": "en_1770",
    "tags": [],
@@ -747,6 +621,46 @@
    }
   },
   {
+   "key": "en_2184",
+   "tags": [
+    "protection"
+   ],
+   "date": "2026-12-17",
+   "v": {
+    "en": {
+     "id": 2184,
+     "t": "Year’s Last Durgashtami Special: Maha-Anushthan of Bagalamukhi-Pratyangira Kavach Path, 1,25,000 Mool Mantra Jaap & Hawan by 21 Brahmins",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797106297146-386714.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2190",
+   "tags": [
+    "money"
+   ],
+   "date": "2026-12-17",
+   "v": {
+    "en": {
+     "id": 2190,
+     "t": "Maa Kali, Maa Tara, Maa Shodashi, Maa Bhuvaneshwari and Maa Bagalamukhi Shakti Samriddhi Maha Yagya",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797106924629-707545.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2193",
+   "tags": [],
+   "date": "2026-12-17",
+   "v": {
+    "en": {
+     "id": 2193,
+     "t": "Legal Victory Sankalp Puja",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797107249816-636851.webp"
+    }
+   }
+  },
+  {
    "key": "hi_1959",
    "tags": [
     "protection"
@@ -796,6 +710,35 @@
      "id": 2055,
      "t": "अंतिम दुर्गाष्टमी शक्तिपीठ महासंगम: कालीघाट 10 महाविद्या पूजन एवं विंध्याचल नवचंडी हवन",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796762501806-638787.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2178",
+   "tags": [
+    "protection"
+   ],
+   "date": "2026-12-17",
+   "v": {
+    "hi": {
+     "id": 2178,
+     "t": "अंतिम दुर्गाष्टमी विशेष: 21 ब्राह्मणों द्वारा बगलामुखी-प्रत्यंगिरा कवच पाठ, 1,25,000 मूल मंत्र जाप एवं हवन का महाअनुष्ठान",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797105683598-556594.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2187",
+   "tags": [
+    "money",
+    "protection"
+   ],
+   "date": "2026-12-17",
+   "v": {
+    "hi": {
+     "id": 2187,
+     "t": "मां काली, मां तारा, मां षोडशी, मां भुवनेश्वरी एवं मां बगलामुखी शक्ति समृद्धि महायज्ञ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797106643980-210815.webp"
     }
    }
   },
@@ -1080,6 +1023,34 @@
    }
   },
   {
+   "key": "hi_2196",
+   "tags": [
+    "shani"
+   ],
+   "date": "2026-12-19",
+   "v": {
+    "hi": {
+     "id": 2196,
+     "t": "सर्व राशि विशेष: संपूर्ण शनि पीड़ा शांति तिल-तैलाभिषेक एवं महापूजा",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797107874213-296756.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2199",
+   "tags": [
+    "shani"
+   ],
+   "date": "2026-12-19",
+   "v": {
+    "hi": {
+     "id": 2199,
+     "t": "मूलांक 8 विशेष: शनि दोष शांति तिल-तैलाभिषेक एवं भाग्योदय महापूजा (जन्म तिथि 8, 17, 26)",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797108229940-555505.webp"
+    }
+   }
+  },
+  {
    "key": "ta_1722",
    "tags": [
     "obstacles"
@@ -1090,6 +1061,18 @@
      "id": 1722,
      "t": "சங்கடஹர கணபதி ஹோமம்",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796040505201-819921.webp"
+    }
+   }
+  },
+  {
+   "key": "en_1767",
+   "tags": [],
+   "date": "2026-12-20",
+   "v": {
+    "en": {
+     "id": 1767,
+     "t": "Surya Ganapathi Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796121005022-509105.webp"
     }
    }
   },
@@ -1172,6 +1155,32 @@
    }
   },
   {
+   "key": "en_2208",
+   "tags": [
+    "karma"
+   ],
+   "date": "2026-12-20",
+   "v": {
+    "en": {
+     "id": 2208,
+     "t": "Gaya Moksh Tirth Sarv Pitru Dosh Shanti Maha Puja",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797143205697-305902.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2215",
+   "tags": [],
+   "date": "2026-12-20",
+   "v": {
+    "en": {
+     "id": 2215,
+     "t": "Vaikunta Ekadashi Special Suprabatham Seva",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797156677421-278385.webp"
+    }
+   }
+  },
+  {
    "key": "hi_2019",
    "tags": [
     "karma"
@@ -1236,6 +1245,32 @@
    }
   },
   {
+   "key": "hi_2202",
+   "tags": [],
+   "date": "2026-12-20",
+   "v": {
+    "hi": {
+     "id": 2202,
+     "t": "मोक्षदा एकादशी विशेष: तिरुपति सुदर्शन हवन महाअनुष्ठान",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797139830648-683073.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2205",
+   "tags": [
+    "karma"
+   ],
+   "date": "2026-12-20",
+   "v": {
+    "hi": {
+     "id": 2205,
+     "t": "गया मोक्ष तीर्थ सर्व पितृ दोष शांति महापूजा",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797140606852-279222.webp"
+    }
+   }
+  },
+  {
    "key": "kn_1854",
    "tags": [],
    "date": "2026-12-20",
@@ -1270,6 +1305,32 @@
      "id": 1651,
      "t": "மஹா சுதர்சன ஹோமம் & ஸ்ரீனிவாச திருக்கல்யாணம்",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796725467931-293054.webp"
+    }
+   }
+  },
+  {
+   "key": "ta_1727",
+   "tags": [
+    "obstacles"
+   ],
+   "date": "2026-12-20",
+   "v": {
+    "ta": {
+     "id": 1727,
+     "t": "சூரிய கணபதி ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796044064296-310318.webp"
+    }
+   }
+  },
+  {
+   "key": "ta_2214",
+   "tags": [],
+   "date": "2026-12-20",
+   "v": {
+    "ta": {
+     "id": 2214,
+     "t": "வைகுண்ட ஏகாதசி சிறப்பு சுப்ரபாத சேவை",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797155695452-785306.webp"
     }
    }
   },
@@ -1507,7 +1568,7 @@
    "v": {
     "en": {
      "id": 1686,
-     "t": "Shiva Arudra Maha Mrityunjaya Homam",
+     "t": "Chidambaram Shiva Arudra Maha Mrityunjaya Homam",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795688859542-672461.webp"
     }
    }
