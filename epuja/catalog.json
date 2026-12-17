@@ -1,68 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-16",
- "validUntil": "2026-12-16",
+ "updated": "2026-12-17",
+ "validUntil": "2026-12-17",
  "pujas": [
-  {
-   "key": "en_1914",
-   "tags": [],
-   "date": "2026-12-16",
-   "v": {
-    "en": {
-     "id": 1914,
-     "t": "Kharmas Special: 30-Day Shri Vishnu Sahasranama & Aditya Hridaya Stotra Mahapath",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796718820737-936564.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1954",
-   "tags": [],
-   "date": "2026-12-16",
-   "v": {
-    "en": {
-     "id": 1954,
-     "t": "Kharmas Special: 30-Day Shri Vishnu Sahasranama & Aditya Hridaya Stotra Mahapath",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796758542637-688021.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1913",
-   "tags": [],
-   "date": "2026-12-16",
-   "v": {
-    "hi": {
-     "id": 1913,
-     "t": "30 दिवसीय विष्णु सहस्रनाम एवं आदित्य हृदय स्तोत्र पाठ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796714733570-4630.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1953",
-   "tags": [],
-   "date": "2026-12-16",
-   "v": {
-    "hi": {
-     "id": 1953,
-     "t": "खरमास विशेष: 30 दिवसीय श्री विष्णु सहस्रनाम एवं आदित्य हृदय स्तोत्र महापाठ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796758528474-67506.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1772",
-   "tags": [],
-   "date": "2026-12-17",
-   "v": {
-    "en": {
-     "id": 1772,
-     "t": "Guru Ganapathi Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796129357798-984774.webp"
-    }
-   }
-  },
   {
    "key": "en_1960",
    "tags": [
@@ -101,20 +41,6 @@
      "id": 2056,
      "t": "Last Durgashtami: Kalighat 10 Mahavidya Pujan & Vindhyachal Navchandi Hawan",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796762519897-869836.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2109",
-   "tags": [
-    "money"
-   ],
-   "date": "2026-12-17",
-   "v": {
-    "en": {
-     "id": 2109,
-     "t": "Maa Mahalakshmi Kripa & Sukha Samriddhi Puja",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796881936848-412642.webp"
     }
    }
   },
@@ -158,20 +84,6 @@
      "id": 2294,
      "t": "ശത്രുക്കളുടെ ഉപദ്രവങ്ങളിൽ നിന്ന് രക്ഷയ്ക്കായി മഹാകാളി ചണ്ഡികാ ഹോമം",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797317114499-665076.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1728",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2026-12-17",
-   "v": {
-    "ta": {
-     "id": 1728,
-     "t": "குரு கணபதி ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796044900031-127297.webp"
     }
    }
   },
@@ -614,6 +526,30 @@
    }
   },
   {
+   "key": "en_2375",
+   "tags": [],
+   "date": "2026-12-20",
+   "v": {
+    "en": {
+     "id": 2375,
+     "t": "Sahasra Kalashabhishekam & Maha Sudarshana Homam Vaikunta Ekadashi Special",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797430938623-108897.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2376",
+   "tags": [],
+   "date": "2026-12-20",
+   "v": {
+    "en": {
+     "id": 2376,
+     "t": "Sri Maha Sudarshana Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797432017478-16740.webp"
+    }
+   }
+  },
+  {
    "key": "hi_2019",
    "tags": [
     "karma"
@@ -913,6 +849,21 @@
      "id": 2220,
      "t": "Kharmas Sarvartha Siddhi Yoga Special: 21-Day Shri Vishnu Sahasranama & Aditya Hridaya Stotra Path",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797175106167-585377.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2359",
+   "tags": [
+    "health",
+    "shiva"
+   ],
+   "date": "2026-12-21",
+   "v": {
+    "en": {
+     "id": 2359,
+     "t": "Maha Mrityunjaya Jaap & Rudrabhishek at Trimbakeshwar Kshetra",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797424126600-98000.webp"
     }
    }
   },
@@ -1271,6 +1222,18 @@
    }
   },
   {
+   "key": "en_2370",
+   "tags": [],
+   "date": "2026-12-23",
+   "v": {
+    "en": {
+     "id": 2370,
+     "t": "Sacred Maha Datta Yagna During Simhastha at Nashik",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797427687886-53505.webp"
+    }
+   }
+  },
+  {
    "key": "hi_2241",
    "tags": [
     "protection"
@@ -1458,6 +1421,18 @@
    }
   },
   {
+   "key": "en_1772",
+   "tags": [],
+   "date": "2026-12-24",
+   "v": {
+    "en": {
+     "id": 1772,
+     "t": "Guru Ganapathi Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796129357798-984774.webp"
+    }
+   }
+  },
+  {
    "key": "en_2319",
    "tags": [
     "rahu_ketu"
@@ -1468,6 +1443,20 @@
      "id": 2319,
      "t": "Rahu Gochar Kaal Sarp Dosha Nivaran Puja & Shanti Havan",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797355377351-439946.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2357",
+   "tags": [
+    "navagraha"
+   ],
+   "date": "2026-12-24",
+   "v": {
+    "en": {
+     "id": 2357,
+     "t": "Navagraha Shanti & Kripaprapti Puja",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797423244714-442559.webp"
     }
    }
   },
@@ -1560,6 +1549,20 @@
    }
   },
   {
+   "key": "ta_1728",
+   "tags": [
+    "obstacles"
+   ],
+   "date": "2026-12-24",
+   "v": {
+    "ta": {
+     "id": 1728,
+     "t": "குரு கணபதி ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796044900031-127297.webp"
+    }
+   }
+  },
+  {
    "key": "te_2257",
    "tags": [
     "health",
@@ -1641,6 +1644,30 @@
    }
   },
   {
+   "key": "en_2371",
+   "tags": [],
+   "date": "2026-12-26",
+   "v": {
+    "en": {
+     "id": 2371,
+     "t": "Bhut-Pret, Tantric Badha, Black Magic and Nazar Dosh Nivaran Special Anushthan",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797428499971-285756.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2373",
+   "tags": [],
+   "date": "2026-12-26",
+   "v": {
+    "en": {
+     "id": 2373,
+     "t": "Bhut-Pret, Tantric Badha, Black Magic and Nazar Dosh Nivaran Special Anushthan",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797428560824-974306.webp"
+    }
+   }
+  },
+  {
    "key": "hi_2342",
    "tags": [
     "shani"
@@ -1665,6 +1692,62 @@
      "id": 2349,
      "t": "शनि साढ़े साती, ढैय्या व महादशा शांति महापूजा एवं शनि तिल तैलाभिषेक",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797417256052-596308.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2360",
+   "tags": [
+    "shani"
+   ],
+   "date": "2026-12-26",
+   "v": {
+    "hi": {
+     "id": 2360,
+     "t": "सर्व राशि विशेष: संपूर्ण शनि पीड़ा शांति तिल-तैलाभिषेक एवं महापूजा",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797426076758-456521.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2362",
+   "tags": [
+    "shani"
+   ],
+   "date": "2026-12-26",
+   "v": {
+    "hi": {
+     "id": 2362,
+     "t": "मूलांक 8 विशेष: शनि दोष शांति तिल-तैलाभिषेक एवं भाग्योदय महापूजा (जन्म तिथि 8, 17, 26)",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797426319146-296919.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2364",
+   "tags": [
+    "navagraha"
+   ],
+   "date": "2026-12-26",
+   "v": {
+    "hi": {
+     "id": 2364,
+     "t": "2026 अंतिम संयोग विशेष: सर्व कार्य सिद्धि नवग्रह शांति नवसमिधा हवन",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797426794085-690857.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2368",
+   "tags": [
+    "navagraha"
+   ],
+   "date": "2026-12-26",
+   "v": {
+    "hi": {
+     "id": 2368,
+     "t": "2026 अंतिम संयोग विशेष: सर्व कार्य सिद्धि नवग्रह शांति नवसमिधा हवन",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797427432177-381223.webp"
     }
    }
   },
@@ -1753,8 +1836,8 @@
    "v": {
     "ta": {
      "id": 1668,
-     "t": "கார்த்திகை மாத மஹா ஐயப்ப சுவாமி மண்டல பூஜை",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796810018508-428875.webp"
+     "t": "மஹா ஐயப்ப சுவாமி மண்டல பூஜை",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797486184647-519519.webp"
     }
    }
   },
@@ -1933,6 +2016,20 @@
    }
   },
   {
+   "key": "en_2358",
+   "tags": [
+    "health"
+   ],
+   "date": "2027-01-01",
+   "v": {
+    "en": {
+     "id": 2358,
+     "t": "Maha Arogya Dhanvantari Homam 2027",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797424029682-888528.webp"
+    }
+   }
+  },
+  {
    "key": "ta_2270",
    "tags": [
     "money",
@@ -1970,6 +2067,46 @@
      "id": 2338,
      "t": "மஹா ஆரோக்கிய தன்வந்திரி ஹோமம் 2027",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797407818431-542851.webp"
+    }
+   }
+  },
+  {
+   "key": "te_2356",
+   "tags": [
+    "navagraha"
+   ],
+   "date": "2027-01-01",
+   "v": {
+    "te": {
+     "id": 2356,
+     "t": "నూతన సంవత్సర ప్రత్యేక సంపూర్ణ నవగ్రహ శాంతి హోమం",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797426518878-79851.webp"
+    }
+   }
+  },
+  {
+   "key": "te_2366",
+   "tags": [
+    "obstacles"
+   ],
+   "date": "2027-01-01",
+   "v": {
+    "te": {
+     "id": 2366,
+     "t": "సంకటమోచన కార్యసిద్ధి దూర్వా గణపతి మహా హోమం",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797427141993-947060.webp"
+    }
+   }
+  },
+  {
+   "key": "te_2379",
+   "tags": [],
+   "date": "2027-01-03",
+   "v": {
+    "te": {
+     "id": 2379,
+     "t": "ఆస్తి మరియు భూ సమస్యలకు భూ వరాహ హోమం",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797488147021-989699.webp"
     }
    }
   }
