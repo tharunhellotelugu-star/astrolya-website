@@ -1,134 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-17",
- "validUntil": "2026-12-17",
+ "updated": "2026-12-18",
+ "validUntil": "2026-12-18",
  "pujas": [
-  {
-   "key": "en_1960",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-12-17",
-   "v": {
-    "en": {
-     "id": 1960,
-     "t": "Maa Baglamukhi-Pratyangira Kavach Path and 21 Kg Red Chilli Havan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796758612787-588962.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2002",
-   "tags": [
-    "protection",
-    "obstacles"
-   ],
-   "date": "2026-12-17",
-   "v": {
-    "en": {
-     "id": 2002,
-     "t": "Maa Baglamukhi, Kaal Bhairav and Sankat Mochan Hanuman Sarv Kasht Nivaran Puja and Yagya",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796759479309-755170.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2056",
-   "tags": [],
-   "date": "2026-12-17",
-   "v": {
-    "en": {
-     "id": 2056,
-     "t": "Last Durgashtami: Kalighat 10 Mahavidya Pujan & Vindhyachal Navchandi Hawan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796762519897-869836.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1959",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-12-17",
-   "v": {
-    "hi": {
-     "id": 1959,
-     "t": "मां बगलामुखी-प्रत्यंगिरा कवच पाठ एवं 21 किलो लाल मिर्च हवन",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796758553889-674121.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2001",
-   "tags": [
-    "protection",
-    "obstacles"
-   ],
-   "date": "2026-12-17",
-   "v": {
-    "hi": {
-     "id": 2001,
-     "t": "मां बगलामुखी, काल भैरव एवं संकट मोचन हनुमान सर्व कष्ट निवारण पूजा एवं यज्ञ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796759461274-686760.webp"
-    }
-   }
-  },
-  {
-   "key": "ml_2294",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-12-17",
-   "v": {
-    "ml": {
-     "id": 2294,
-     "t": "ശത്രുക്കളുടെ ഉപദ്രവങ്ങളിൽ നിന്ന് രക്ഷയ്ക്കായി മഹാകാളി ചണ്ഡികാ ഹോമം",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797317114499-665076.webp"
-    }
-   }
-  },
-  {
-   "key": "te_1747",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-12-17",
-   "v": {
-    "te": {
-     "id": 1747,
-     "t": "శత్రు బాధల నుంచి రక్షణ కోసం మహాకాళీ చండికా హోమం",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796104234707-475065.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1683",
-   "tags": [
-    "shani"
-   ],
-   "date": "2026-12-18",
-   "v": {
-    "en": {
-     "id": 1683,
-     "t": "Shani Sade Sati, Dhaiya and Mahadasha Shanti Maha Puja and Shani Til-Tailabhishek",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795686848795-376921.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1764",
-   "tags": [
-    "money"
-   ],
-   "date": "2026-12-18",
-   "v": {
-    "en": {
-     "id": 1764,
-     "t": "Lakshmi Ganapathi Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796119313191-325332.webp"
-    }
-   }
-  },
   {
    "key": "en_2068",
    "tags": [
@@ -140,20 +14,6 @@
      "id": 2068,
      "t": "Dhanprapti Kanakdhara Stotra Path, Ashtalaxmi Pujan and Laxmi-Kuber Rin Mukti Yagya",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796759511135-763061.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2155",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-12-18",
-   "v": {
-    "en": {
-     "id": 2155,
-     "t": "Tantra-Mantra Nivaran and Shatru Badha Shanti: Maa Meldi Shabar Mahahavan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796989164269-849883.webp"
     }
    }
   },
@@ -214,17 +74,16 @@
    }
   },
   {
-   "key": "ta_1720",
+   "key": "en_1683",
    "tags": [
-    "money",
-    "obstacles"
+    "shani"
    ],
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "v": {
-    "ta": {
-     "id": 1720,
-     "t": "லட்சுமி கணபதி ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796036548628-967161.webp"
+    "en": {
+     "id": 1683,
+     "t": "Shani Sade Sati, Dhaiya and Mahadasha Shanti Maha Puja and Shani Til-Tailabhishek",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795686848795-376921.webp"
     }
    }
   },
@@ -550,6 +409,20 @@
    }
   },
   {
+   "key": "en_2383",
+   "tags": [
+    "karma"
+   ],
+   "date": "2026-12-20",
+   "v": {
+    "en": {
+     "id": 2383,
+     "t": "7 Janam Dosh Nivaran, 11 Vishnu Sahasranama and Paap-Kshay Yagya Maha Anushthan",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796759593188-499746.webp"
+    }
+   }
+  },
+  {
    "key": "hi_2019",
    "tags": [
     "karma"
@@ -841,18 +714,6 @@
    }
   },
   {
-   "key": "en_2220",
-   "tags": [],
-   "date": "2026-12-21",
-   "v": {
-    "en": {
-     "id": 2220,
-     "t": "Kharmas Sarvartha Siddhi Yoga Special: 21-Day Shri Vishnu Sahasranama & Aditya Hridaya Stotra Path",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797175106167-585377.webp"
-    }
-   }
-  },
-  {
    "key": "en_2359",
    "tags": [
     "health",
@@ -907,18 +768,6 @@
      "id": 1983,
      "t": "11,000 महामृत्युंजय मंत्र जाप एवं दशांश हवन",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796758705032-926756.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2217",
-   "tags": [],
-   "date": "2026-12-21",
-   "v": {
-    "hi": {
-     "id": 2217,
-     "t": "खरमास सर्वार्थ सिद्धि योग विशेष: 21 दिवसीय श्री विष्णु सहस्रनाम एवं आदित्य हृदय स्तोत्र पाठ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797174068181-227725.webp"
     }
    }
   },
@@ -1234,6 +1083,20 @@
    }
   },
   {
+   "key": "en_2380",
+   "tags": [
+    "protection"
+   ],
+   "date": "2026-12-23",
+   "v": {
+    "en": {
+     "id": 2380,
+     "t": "Maa Baglamukhi Siddh Tantrik 36 Herbs and Chilli Havan",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797488878118-517675.webp"
+    }
+   }
+  },
+  {
    "key": "hi_2241",
    "tags": [
     "protection"
@@ -1282,7 +1145,7 @@
     "hi": {
      "id": 2262,
      "t": "वर्ष 2026 की अंतिम पूर्णिमा विशेष: मां त्रिपुरा सुंदरी सहस्रनाम पाठ, श्रीयंत्र हवन एवं ललिता माता शक्तिपीठ आरती",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797227816888-770997.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797524974970-878691.webp"
     }
    }
   },
@@ -1530,7 +1393,7 @@
     "kn": {
      "id": 2306,
      "t": "ಮಹಾ ಮೃತ್ಯುಂಜಯ ಹೋಮ ಮತ್ತು ರುದ್ರಾಭಿಷೇಕ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797400206347-703081.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797491645444-64307.webp"
     }
    }
   },
@@ -1574,6 +1437,20 @@
      "id": 2257,
      "t": "మహా మృత్యుంజయ హోమం మరియు రుద్రాభిషేకం",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797226267436-690976.webp"
+    }
+   }
+  },
+  {
+   "key": "en_1764",
+   "tags": [
+    "money"
+   ],
+   "date": "2026-12-25",
+   "v": {
+    "en": {
+     "id": 1764,
+     "t": "Lakshmi Ganapathi Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796119313191-325332.webp"
     }
    }
   },
@@ -1644,6 +1521,21 @@
    }
   },
   {
+   "key": "ta_1720",
+   "tags": [
+    "money",
+    "obstacles"
+   ],
+   "date": "2026-12-25",
+   "v": {
+    "ta": {
+     "id": 1720,
+     "t": "லட்சுமி கணபதி ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796036548628-967161.webp"
+    }
+   }
+  },
+  {
    "key": "en_2371",
    "tags": [],
    "date": "2026-12-26",
@@ -1664,6 +1556,18 @@
      "id": 2373,
      "t": "Bhut-Pret, Tantric Badha, Black Magic and Nazar Dosh Nivaran Special Anushthan",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797428560824-974306.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2381",
+   "tags": [],
+   "date": "2026-12-26",
+   "v": {
+    "en": {
+     "id": 2381,
+     "t": "Gudhya Tantrik Raj Matangi Maha Puja and Homa",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797510571805-407407.webp"
     }
    }
   },
@@ -2026,6 +1930,22 @@
      "id": 2358,
      "t": "Maha Arogya Dhanvantari Homam 2027",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797424029682-888528.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2386",
+   "tags": [
+    "money",
+    "protection",
+    "health"
+   ],
+   "date": "2027-01-01",
+   "v": {
+    "en": {
+     "id": 2386,
+     "t": "New Year Special: Maa Baglamukhi – Pratyangira – Mahabhairav Maha Puja for Health, Protection & Wealth",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797570107681-140498.webp"
     }
    }
   },
