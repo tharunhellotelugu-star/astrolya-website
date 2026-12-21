@@ -1,178 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-20",
- "validUntil": "2026-12-20",
+ "updated": "2026-12-21",
+ "validUntil": "2026-12-21",
  "pujas": [
-  {
-   "key": "en_2020",
-   "tags": [
-    "karma"
-   ],
-   "date": "2026-12-20",
-   "v": {
-    "en": {
-     "id": 2020,
-     "t": "7 Janam Dosh Nivaran, 11 Vishnu Sahasranama and Paap-Kshay Yagya Maha Anushthan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796759593188-499746.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2026",
-   "tags": [],
-   "date": "2026-12-20",
-   "v": {
-    "en": {
-     "id": 2026,
-     "t": "Brihaspati Guru Grah Yagya, Vishnu Sahasranama and Banana Tree Puja",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796759696930-213493.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2032",
-   "tags": [],
-   "date": "2026-12-20",
-   "v": {
-    "en": {
-     "id": 2032,
-     "t": "Special Shanti Maha Puja for Severe and Hidden Doshas in the Kundli",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796759729421-232345.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2062",
-   "tags": [
-    "money"
-   ],
-   "date": "2026-12-20",
-   "v": {
-    "en": {
-     "id": 2062,
-     "t": "Vaikunth Ekadashi Mahamuhurat: Sanwaliya Seth Karza-Mukti Pujan and Kanakdhara Maha-Havan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797702812670-608657.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2177",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-12-20",
-   "v": {
-    "en": {
-     "id": 2177,
-     "t": "Shri Narasimha Kavach and Maha Chandi Homa",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797079631252-258668.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2265",
-   "tags": [
-    "karma"
-   ],
-   "date": "2026-12-20",
-   "v": {
-    "en": {
-     "id": 2265,
-     "t": "Margashirsha Month Special: 11 Vishnu Sahasranama Path, Maa Tripura Sundari Sahasranama Path & Paap Kshaya Maha Yagya",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797228061772-805833.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2337",
-   "tags": [],
-   "date": "2026-12-20",
-   "v": {
-    "en": {
-     "id": 2337,
-     "t": "Sacred Maha Tarpan Puja at the Holy Godavari Ghat, Nashik",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797403344632-661295.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2383",
-   "tags": [
-    "karma"
-   ],
-   "date": "2026-12-20",
-   "v": {
-    "en": {
-     "id": 2383,
-     "t": "7 Janam Dosh Nivaran, 11 Vishnu Sahasranama and Paap-Kshay Yagya Maha Anushthan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796759593188-499746.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2019",
-   "tags": [
-    "karma"
-   ],
-   "date": "2026-12-20",
-   "v": {
-    "hi": {
-     "id": 2019,
-     "t": "7 जन्म दोष निवारण 11 विष्णु सहस्रनाम एवं पाप-क्षय यज्ञ महाअनुष्ठान",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796759579251-852437.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2025",
-   "tags": [],
-   "date": "2026-12-20",
-   "v": {
-    "hi": {
-     "id": 2025,
-     "t": "बृहस्पति गुरु ग्रह यज्ञ, विष्णु सहस्रनाम और केले के पेड़ की पूजा",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796759680135-887989.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2031",
-   "tags": [],
-   "date": "2026-12-20",
-   "v": {
-    "hi": {
-     "id": 2031,
-     "t": "कुंडली के सबसे घातक और छिपे दोषों की विशेष शांति महापूजा",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796759717982-322412.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2061",
-   "tags": [
-    "money"
-   ],
-   "date": "2026-12-20",
-   "v": {
-    "hi": {
-     "id": 2061,
-     "t": "वैकुंठ एकादशी महामुहूर्त: सांवलिया सेठ कर्ज-मुक्ति पूजन एवं कनकधारा महा-हवन",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797702728948-937252.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1770",
-   "tags": [],
-   "date": "2026-12-21",
-   "v": {
-    "en": {
-     "id": 1770,
-     "t": "Chandramouli Ganapathi Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796123044763-270509.webp"
-    }
-   }
-  },
   {
    "key": "en_1972",
    "tags": [
@@ -271,20 +101,6 @@
      "id": 2274,
      "t": "16 सोमवार पंचामृत रुद्राभिषेक",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1792409581145-814242.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1723",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2026-12-21",
-   "v": {
-    "ta": {
-     "id": 1723,
-     "t": "சந்திரமௌலி கணபதி ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796041479811-882967.webp"
     }
    }
   },
@@ -1262,6 +1078,18 @@
    }
   },
   {
+   "key": "en_1770",
+   "tags": [],
+   "date": "2026-12-28",
+   "v": {
+    "en": {
+     "id": 1770,
+     "t": "Chandramouli Ganapathi Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796123044763-270509.webp"
+    }
+   }
+  },
+  {
    "key": "en_1990",
    "tags": [
     "health",
@@ -1402,6 +1230,20 @@
    }
   },
   {
+   "key": "ta_1723",
+   "tags": [
+    "obstacles"
+   ],
+   "date": "2026-12-28",
+   "v": {
+    "ta": {
+     "id": 1723,
+     "t": "சந்திரமௌலி கணபதி ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796041479811-882967.webp"
+    }
+   }
+  },
+  {
    "key": "en_2085",
    "tags": [],
    "date": "2026-12-29",
@@ -1436,6 +1278,48 @@
      "id": 2393,
      "t": "Maa Mangala Manaskamana Purti Puja & Abhayakavacha Homa",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797653273278-346645.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2418",
+   "tags": [
+    "protection",
+    "obstacles"
+   ],
+   "date": "2026-12-29",
+   "v": {
+    "en": {
+     "id": 2418,
+     "t": "Maa Baglamukhi Shatru Buddhi Vinashini Yagya & Hanuman Shatrunjay Pujan",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797830831904-217171.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2420",
+   "tags": [],
+   "date": "2026-12-29",
+   "v": {
+    "en": {
+     "id": 2420,
+     "t": "Legal Victory Sankalp Puja",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797831313749-745680.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2414",
+   "tags": [
+    "protection",
+    "obstacles"
+   ],
+   "date": "2026-12-29",
+   "v": {
+    "hi": {
+     "id": 2414,
+     "t": "मां बगलामुखी शत्रु बुद्धि विनाशिनी यज्ञ एवं हनुमान शत्रुंजय पूजन",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797830340097-228794.webp"
     }
    }
   },
@@ -1510,6 +1394,18 @@
    }
   },
   {
+   "key": "en_2422",
+   "tags": [],
+   "date": "2027-01-01",
+   "v": {
+    "en": {
+     "id": 2422,
+     "t": "New Year Special Homams 2027",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797832035782-238618.webp"
+    }
+   }
+  },
+  {
    "key": "ta_2270",
    "tags": [
     "money",
@@ -1547,6 +1443,18 @@
      "id": 2338,
      "t": "மஹா ஆரோக்கிய தன்வந்திரி ஹோமம் 2027",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797407818431-542851.webp"
+    }
+   }
+  },
+  {
+   "key": "ta_2417",
+   "tags": [],
+   "date": "2027-01-01",
+   "v": {
+    "ta": {
+     "id": 2417,
+     "t": "புத்தாண்டு சிறப்பு ஹோமங்கள் 2027",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797830547687-337692.webp"
     }
    }
   },
