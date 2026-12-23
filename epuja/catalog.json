@@ -1,143 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-22",
- "validUntil": "2026-12-22",
+ "updated": "2026-12-23",
+ "validUntil": "2026-12-23",
  "pujas": [
-  {
-   "key": "en_2044",
-   "tags": [],
-   "date": "2026-12-22",
-   "v": {
-    "en": {
-     "id": 2044,
-     "t": "11 Kg Sindoor Chola Arpan, Chameli Tel Abhishek and Bajrang Baan Path",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796760650766-859908.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2235",
-   "tags": [
-    "protection",
-    "obstacles"
-   ],
-   "date": "2026-12-22",
-   "v": {
-    "en": {
-     "id": 2235,
-     "t": "7,000 Mangal Grah Shanti Mantra Jaap and Hanuman Suraksha Maha-Havan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797176862665-598964.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2268",
-   "tags": [
-    "protection",
-    "obstacles"
-   ],
-   "date": "2026-12-22",
-   "v": {
-    "en": {
-     "id": 2268,
-     "t": "Maa Mahisamardini Sankat Mochan & Kashta Nibaran Puja",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797228410449-380119.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2275",
-   "tags": [],
-   "date": "2026-12-22",
-   "v": {
-    "en": {
-     "id": 2275,
-     "t": "Maa Chamunda Maha Shakti Sadhana for the Removal of Grave Dangers",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797245020836-366320.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2279",
-   "tags": [
-    "shiva"
-   ],
-   "date": "2026-12-22",
-   "v": {
-    "en": {
-     "id": 2279,
-     "t": "Mangal Dosha Shanti Puja, Peepal Tree Puja & Mangalnath Mahadev Mahabhishek",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797246457058-774171.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2043",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2026-12-22",
-   "v": {
-    "hi": {
-     "id": 2043,
-     "t": "पंचमुखी हनुमान 11 किलो सिंदूर चोला अर्पण, चमेली तेल अभिषेक एवं बजरंग बाण पाठ विशेष पूजा एवं यज्ञ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796760626474-268402.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2232",
-   "tags": [
-    "protection",
-    "obstacles"
-   ],
-   "date": "2026-12-22",
-   "v": {
-    "hi": {
-     "id": 2232,
-     "t": "7,000 मंगल ग्रह शांति मंत्र जाप एवं हनुमान सुरक्षा महा-हवन",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797176540244-506658.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2238",
-   "tags": [],
-   "date": "2026-12-22",
-   "v": {
-    "hi": {
-     "id": 2238,
-     "t": "मूलांक 9 विशेष: मंगल ग्रह शांति महापूजा (जन्म तिथि 9, 18, 27)",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797177303370-28291.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2276",
-   "tags": [],
-   "date": "2026-12-22",
-   "v": {
-    "hi": {
-     "id": 2276,
-     "t": "मंगल दोष शांति पूजा, पीपल वृक्ष पूजा एवं मंगलनाथ महादेव महाभिषेक: भारत के सबसे बड़े मंगल मंदिर विशेष",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797246348444-182373.webp"
-    }
-   }
-  },
-  {
-   "key": "ml_2451",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2026-12-22",
-   "v": {
-    "ml": {
-     "id": 2451,
-     "t": "പഞ്ചമുഖ ഹനുമാന് 11 കിലോ സിന്ദൂര സമർപ്പണം, മുല്ലപ്പൂ തൈലാഭിഷേകം, ബജ്‌രംഗ് ബാൺ പാരായണം, വിശേഷ ഹോമം",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797419856537-58477.webp"
-    }
-   }
-  },
   {
    "key": "en_1294",
    "tags": [
@@ -149,18 +14,6 @@
      "id": 1294,
      "t": "Maa Dipeshwari Mahasiddha Maha Havan for Removal of Obstacles",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796978122340-233476.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1769",
-   "tags": [],
-   "date": "2026-12-23",
-   "v": {
-    "en": {
-     "id": 1769,
-     "t": "Vidya Ganapathi Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796128656649-453105.webp"
     }
    }
   },
@@ -302,20 +155,6 @@
    }
   },
   {
-   "key": "hi_2335",
-   "tags": [
-    "karma"
-   ],
-   "date": "2026-12-23",
-   "v": {
-    "hi": {
-     "id": 2335,
-     "t": "पितृ दोष शांति हेतु श्री दत्तात्रेय अभिषेक एवं हवन",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797362405485-920344.webp"
-    }
-   }
-  },
-  {
    "key": "hi_2388",
    "tags": [],
    "date": "2026-12-23",
@@ -324,56 +163,6 @@
      "id": 2388,
      "t": "मां त्रिपुरा सुंदरी सहस्रनाम पाठ, श्री यंत्र हवन एवं ललिता माता शक्तिपीठ आरती",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797596270223-893343.webp"
-    }
-   }
-  },
-  {
-   "key": "ml_2346",
-   "tags": [],
-   "date": "2026-12-23",
-   "v": {
-    "ml": {
-     "id": 2346,
-     "t": "ദത്താത്രേയ ഹോമവും ശ്രീ ഗുരുദത്ത പാദുകാ പൂജയും",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797417085270-778101.webp"
-    }
-   }
-  },
-  {
-   "key": "ml_2353",
-   "tags": [],
-   "date": "2026-12-23",
-   "v": {
-    "ml": {
-     "id": 2353,
-     "t": "ശ്രീ ത്രിപുരസുന്ദരി സഹസ്രനാമ പാരായണം, ശ്രീയന്ത്ര ഹോമം, ലളിതാദേവി ശക്തിപീഠ ആരതി",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797419231894-517605.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1709",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2026-12-23",
-   "v": {
-    "ta": {
-     "id": 1709,
-     "t": "வித்யா கணபதி ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795869828504-207294.webp"
-    }
-   }
-  },
-  {
-   "key": "te_1694",
-   "tags": [],
-   "date": "2026-12-23",
-   "v": {
-    "te": {
-     "id": 1694,
-     "t": "దత్తాత్రేయ హోమం మరియు శ్రీ గురుదత్త పాదుకా పూజ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795766390538-984999.webp"
     }
    }
   },
@@ -854,6 +643,20 @@
    }
   },
   {
+   "key": "en_2454",
+   "tags": [
+    "marriage"
+   ],
+   "date": "2026-12-27",
+   "v": {
+    "en": {
+     "id": 2454,
+     "t": "Sarpabali Pooja: Serpent Dosha Relief, Marriage Blessings & Children",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797926893796-148960.webp"
+    }
+   }
+  },
+  {
    "key": "hi_2395",
    "tags": [
     "obstacles"
@@ -1116,6 +919,20 @@
    }
   },
   {
+   "key": "hi_2453",
+   "tags": [
+    "shiva"
+   ],
+   "date": "2026-12-28",
+   "v": {
+    "hi": {
+     "id": 2453,
+     "t": "16 सोमवार पंचामृत रुद्राभिषेक",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1792409581145-814242.webp"
+    }
+   }
+  },
+  {
    "key": "ta_1670",
    "tags": [],
    "date": "2026-12-28",
@@ -1174,20 +991,6 @@
      "id": 2253,
      "t": "Shri Shukra Graha Shanti & Foreign Travel Benefit Maha Puja",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797225657397-39374.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2393",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-12-29",
-   "v": {
-    "en": {
-     "id": 2393,
-     "t": "Maa Mangala Manaskamana Purti Puja & Abhayakavacha Homa",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797653273278-346645.webp"
     }
    }
   },
@@ -1258,6 +1061,32 @@
      "id": 1726,
      "t": "ருணமோசன கணபதி ஹோமம்",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796042718699-295093.webp"
+    }
+   }
+  },
+  {
+   "key": "en_1769",
+   "tags": [],
+   "date": "2026-12-30",
+   "v": {
+    "en": {
+     "id": 1769,
+     "t": "Vidya Ganapathi Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796128656649-453105.webp"
+    }
+   }
+  },
+  {
+   "key": "ta_1709",
+   "tags": [
+    "obstacles"
+   ],
+   "date": "2026-12-30",
+   "v": {
+    "ta": {
+     "id": 1709,
+     "t": "வித்யா கணபதி ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795869828504-207294.webp"
     }
    }
   },
@@ -1436,7 +1265,21 @@
     "en": {
      "id": 2422,
      "t": "New Year Special Homams 2027",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797832035782-238618.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797936095927-54055.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2466",
+   "tags": [
+    "karma"
+   ],
+   "date": "2027-01-01",
+   "v": {
+    "hi": {
+     "id": 2466,
+     "t": "नववर्ष विशेष: पितृ स्मरण के साथ 101 जरूरतमंदों को अन्नदान सेवा",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797946503491-761848.webp"
     }
    }
   },
@@ -1451,7 +1294,7 @@
     "kn": {
      "id": 2433,
      "t": "ಶ್ರೀ ಮಹಾಲಕ್ಷ್ಮೀ–ಕುಬೇರ ಹಾಗೂ ಗಣಪತಿ ಐಶ್ವರ್ಯ ಸಂಕಲ್ಪ ಪೂಜೆ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797917337257-478451.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797933161351-157629.webp"
     }
    }
   },
@@ -1518,7 +1361,7 @@
     "te": {
      "id": 2356,
      "t": "నూతన సంవత్సర ప్రత్యేక సంపూర్ణ నవగ్రహ శాంతి హోమం",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797426518878-79851.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797943732470-753125.webp"
     }
    }
   },
@@ -1537,6 +1380,21 @@
    }
   },
   {
+   "key": "kn_2463",
+   "tags": [
+    "shani",
+    "rahu_ketu"
+   ],
+   "date": "2027-01-02",
+   "v": {
+    "kn": {
+     "id": 2463,
+     "t": "ಶನಿ–ರಾಹು ದೋಷ ನಿವಾರಣಾ ತೈಲಾಭಿಷೇಕ ಮತ್ತು ಮಹಾಪೂಜೆ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797944160110-790296.webp"
+    }
+   }
+  },
+  {
    "key": "en_2401",
    "tags": [
     "property"
@@ -1551,6 +1409,34 @@
    }
   },
   {
+   "key": "kn_403",
+   "tags": [
+    "property"
+   ],
+   "date": "2027-01-03",
+   "v": {
+    "kn": {
+     "id": 403,
+     "t": "ಶ್ರೀ ಭೂವರಾಹ ಸ್ವಾಮಿ ಪೂಜೆ ಮತ್ತು ಹೋಮ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797937266859-473053.webp"
+    }
+   }
+  },
+  {
+   "key": "ta_2461",
+   "tags": [
+    "money"
+   ],
+   "date": "2027-01-03",
+   "v": {
+    "ta": {
+     "id": 2461,
+     "t": "மார்கழி ஏகாதசி மகாலட்சுமி ஸ்ரீ சூக்த ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797942183474-735563.webp"
+    }
+   }
+  },
+  {
    "key": "te_2379",
    "tags": [],
    "date": "2027-01-03",
@@ -1558,7 +1444,7 @@
     "te": {
      "id": 2379,
      "t": "ఆస్తి మరియు భూ సమస్యలకు భూ వరాహ హోమం",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797488147021-989699.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798005346896-291131.webp"
     }
    }
   },
@@ -1573,6 +1459,32 @@
      "id": 2426,
      "t": "భయాల నివారణ, ఆపదల నుంచి రక్షణ కోసం త్రిశక్తి చండీ హోమం",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797836269164-574150.webp"
+    }
+   }
+  },
+  {
+   "key": "te_2464",
+   "tags": [
+    "karma"
+   ],
+   "date": "2027-01-15",
+   "v": {
+    "te": {
+     "id": 2464,
+     "t": "పితృశాంతి, పితృదోష నివారణ కోసం పితృ తిలతర్పణం, తిలహోమం",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797944417230-997084.webp"
+    }
+   }
+  },
+  {
+   "key": "te_2462",
+   "tags": [],
+   "date": "2027-01-18",
+   "v": {
+    "te": {
+     "id": 2462,
+     "t": "సంతాన ప్రాప్తి, సత్సంతానం కోసం సంతాన వేణుగోపాల స్వామి హోమం",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797943011078-412491.webp"
     }
    }
   }
