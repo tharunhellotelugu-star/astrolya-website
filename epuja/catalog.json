@@ -1,171 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-23",
- "validUntil": "2026-12-23",
+ "updated": "2026-12-24",
+ "validUntil": "2026-12-24",
  "pujas": [
-  {
-   "key": "en_1294",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2026-12-23",
-   "v": {
-    "en": {
-     "id": 1294,
-     "t": "Maa Dipeshwari Mahasiddha Maha Havan for Removal of Obstacles",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796978122340-233476.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2244",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-12-23",
-   "v": {
-    "en": {
-     "id": 2244,
-     "t": "Year’s Last Purnima Special: Maha-Anushthan of Bagalamukhi-Pratyangira Kavach Path, 1,25,000 Mool Mantra Jaap & Hawan by 21 Brahmins",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797177964048-751229.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2250",
-   "tags": [
-    "protection",
-    "obstacles"
-   ],
-   "date": "2026-12-23",
-   "v": {
-    "en": {
-     "id": 2250,
-     "t": "Kaal Bhairav, Maa Baglamukhi and Sankat Mochan Hanuman Sarv Kasht Nivaran Puja and Yagya",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797179580396-119170.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2285",
-   "tags": [
-    "protection",
-    "obstacles"
-   ],
-   "date": "2026-12-23",
-   "v": {
-    "en": {
-     "id": 2285,
-     "t": "Last Purnima of 2026: Shri Hanuman, Bhairav, Maha Kali Complete Protection Maha Yagya",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797248004583-121395.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2370",
-   "tags": [],
-   "date": "2026-12-23",
-   "v": {
-    "en": {
-     "id": 2370,
-     "t": "Sacred Maha Datta Yagna During Simhastha at Nashik",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797574109468-266833.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2380",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-12-23",
-   "v": {
-    "en": {
-     "id": 2380,
-     "t": "Maa Baglamukhi Siddh Tantrik 36 Herbs and Chilli Havan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797488878118-517675.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2390",
-   "tags": [],
-   "date": "2026-12-23",
-   "v": {
-    "en": {
-     "id": 2390,
-     "t": "Maa Tripura Sundari Sahasranama Path, Sri Yantra Havan, and Lalita Mata Shaktipeeth Aarti",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797596610288-393439.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2241",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-12-23",
-   "v": {
-    "hi": {
-     "id": 2241,
-     "t": "अंतिम पूर्णिमा विशेष: 21 ब्राह्मणों द्वारा बगलामुखी-प्रत्यंगिरा कवच पाठ, 1,25,000 मूल मंत्र जाप एवं हवन का महाअनुष्ठान",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797177840540-964024.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2247",
-   "tags": [
-    "protection",
-    "obstacles"
-   ],
-   "date": "2026-12-23",
-   "v": {
-    "hi": {
-     "id": 2247,
-     "t": "काल भैरव, मां बगलामुखी एवं संकट मोचन हनुमान सर्व कष्ट निवारण पूजा एवं यज्ञ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797179277131-880651.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2262",
-   "tags": [],
-   "date": "2026-12-23",
-   "v": {
-    "hi": {
-     "id": 2262,
-     "t": "वर्ष 2026 की अंतिम पूर्णिमा विशेष: मां त्रिपुरा सुंदरी सहस्रनाम पाठ, श्रीयंत्र हवन एवं ललिता माता शक्तिपीठ आरती",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797524974970-878691.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2303",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2026-12-23",
-   "v": {
-    "hi": {
-     "id": 2303,
-     "t": "ऋण-मुक्ति विशेष: गन्ने का रस अभिषेक एवं गणेश विघ्नहर्ता पूजा और हवन",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797339849069-853528.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2388",
-   "tags": [],
-   "date": "2026-12-23",
-   "v": {
-    "hi": {
-     "id": 2388,
-     "t": "मां त्रिपुरा सुंदरी सहस्रनाम पाठ, श्री यंत्र हवन एवं ललिता माता शक्तिपीठ आरती",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797596270223-893343.webp"
-    }
-   }
-  },
   {
    "key": "en_1686",
    "tags": [
@@ -178,18 +15,6 @@
      "id": 1686,
      "t": "Chidambaram Shiva Arudra Maha Mrityunjaya Homam",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797325952620-643909.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1772",
-   "tags": [],
-   "date": "2026-12-24",
-   "v": {
-    "en": {
-     "id": 1772,
-     "t": "Guru Ganapathi Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796129357798-984774.webp"
     }
    }
   },
@@ -208,16 +33,17 @@
    }
   },
   {
-   "key": "en_2357",
+   "key": "en_2470",
    "tags": [
-    "navagraha"
+    "rahu_ketu",
+    "shiva"
    ],
    "date": "2026-12-24",
    "v": {
     "en": {
-     "id": 2357,
-     "t": "Navagraha Shanti & Kripaprapti Puja",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797423244714-442559.webp"
+     "id": 2470,
+     "t": "Rahu-Ketu Peeda Shanti Puja & Shiv Rudrabhishek (For All 12 Rashi)",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798007392601-366300.webp"
     }
    }
   },
@@ -291,35 +117,6 @@
      "id": 1652,
      "t": "சிவ ஆருத்ரா மகா மிருத்யுஞ்சய ஹோமம்",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797236312044-463763.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1728",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2026-12-24",
-   "v": {
-    "ta": {
-     "id": 1728,
-     "t": "குரு கணபதி ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796044900031-127297.webp"
-    }
-   }
-  },
-  {
-   "key": "te_2257",
-   "tags": [
-    "health",
-    "shiva"
-   ],
-   "date": "2026-12-24",
-   "v": {
-    "te": {
-     "id": 2257,
-     "t": "శివ ఆరుద్ర మహా మృత్యుంజయ హోమం మరియు రుద్రాభిషేకం",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797852003927-256514.webp"
     }
    }
   },
@@ -638,7 +435,7 @@
     "en": {
      "id": 2450,
      "t": "Ashlesha Bali & Sarpa Dosha Shanti Puja",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797915816144-449261.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798087480307-605638.webp"
     }
    }
   },
@@ -651,6 +448,20 @@
    "v": {
     "en": {
      "id": 2454,
+     "t": "Sarpabali Pooja: Serpent Dosha Relief, Marriage Blessings & Children",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797926893796-148960.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2481",
+   "tags": [
+    "marriage"
+   ],
+   "date": "2026-12-27",
+   "v": {
+    "en": {
+     "id": 2481,
      "t": "Sarpabali Pooja: Serpent Dosha Relief, Marriage Blessings & Children",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797926893796-148960.webp"
     }
@@ -805,35 +616,6 @@
    }
   },
   {
-   "key": "en_1990",
-   "tags": [
-    "health",
-    "shiva"
-   ],
-   "date": "2026-12-28",
-   "v": {
-    "en": {
-     "id": 1990,
-     "t": "Omkareshwar Jyotirlinga Mahamrityunjay Rudrabhishek",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796758753558-443536.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1996",
-   "tags": [
-    "shiva"
-   ],
-   "date": "2026-12-28",
-   "v": {
-    "en": {
-     "id": 1996,
-     "t": "Ekling Ji Maharaj Rudrabhishek and Rudra Havan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796758789343-331037.webp"
-    }
-   }
-  },
-  {
    "key": "en_2176",
    "tags": [],
    "date": "2026-12-28",
@@ -842,79 +624,6 @@
      "id": 2176,
      "t": "Krishna Paksha Panchami Sri Maha Varahi Homam",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797070429996-547624.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2412",
-   "tags": [
-    "health",
-    "shiva"
-   ],
-   "date": "2026-12-28",
-   "v": {
-    "en": {
-     "id": 2412,
-     "t": "Moolank 2 Special: Stability, Good Health & Chandra Shanti Omkareshwar Rudrabhishek (Birth Dates 2, 11, 20, 29)",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797707767326-483846.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1989",
-   "tags": [
-    "health",
-    "shiva"
-   ],
-   "date": "2026-12-28",
-   "v": {
-    "hi": {
-     "id": 1989,
-     "t": "ओंकारेश्वर ज्योतिर्लिंग महामृत्युंजय रुद्राभिषेक",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796758739540-512461.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_1995",
-   "tags": [
-    "shiva"
-   ],
-   "date": "2026-12-28",
-   "v": {
-    "hi": {
-     "id": 1995,
-     "t": "एकलिंग जी महाराज रुद्राभिषेक एवं रुद्र हवन",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796758768732-44369.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2408",
-   "tags": [
-    "shiva"
-   ],
-   "date": "2026-12-28",
-   "v": {
-    "hi": {
-     "id": 2408,
-     "t": "चंद्र यंत्र शांति पूजन एवं ॐकारेश्वर रुद्राभिषेक",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797707154541-935184.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2410",
-   "tags": [
-    "health",
-    "shiva"
-   ],
-   "date": "2026-12-28",
-   "v": {
-    "hi": {
-     "id": 2410,
-     "t": "मूलांक 2 विशेष: स्थिरता, आरोग्य एवं चंद्र शांति ओंकारेश्वर रुद्राभिषेक (जन्म तिथि 2, 11, 20, 29)",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797707383198-443428.webp"
     }
    }
   },
@@ -1091,6 +800,18 @@
    }
   },
   {
+   "key": "en_1772",
+   "tags": [],
+   "date": "2026-12-31",
+   "v": {
+    "en": {
+     "id": 1772,
+     "t": "Guru Ganapathi Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796129357798-984774.webp"
+    }
+   }
+  },
+  {
    "key": "en_2438",
    "tags": [
     "money",
@@ -1202,6 +923,20 @@
    }
   },
   {
+   "key": "ta_1728",
+   "tags": [
+    "obstacles"
+   ],
+   "date": "2026-12-31",
+   "v": {
+    "ta": {
+     "id": 1728,
+     "t": "குரு கணபதி ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796044900031-127297.webp"
+    }
+   }
+  },
+  {
    "key": "en_2271",
    "tags": [
     "money"
@@ -1293,8 +1028,8 @@
    "v": {
     "kn": {
      "id": 2433,
-     "t": "ಶ್ರೀ ಮಹಾಲಕ್ಷ್ಮೀ–ಕುಬೇರ ಹಾಗೂ ಗಣಪತಿ ಐಶ್ವರ್ಯ ಸಂಕಲ್ಪ ಪೂಜೆ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797933161351-157629.webp"
+     "t": "ಶ್ರೀ ಮಹಾಲಕ್ಷ್ಮೀ–ಕುಬೇರ ಗಣಪತಿ ಹೋಮ ಹಾಗೂ ಐಶ್ವರ್ಯ ಸಂಕಲ್ಪ ಪೂಜೆ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798035338936-917559.webp"
     }
    }
   },
@@ -1423,6 +1158,21 @@
    }
   },
   {
+   "key": "ml_2474",
+   "tags": [
+    "money",
+    "health"
+   ],
+   "date": "2027-01-03",
+   "v": {
+    "ml": {
+     "id": 2474,
+     "t": "ആയുരാരോഗ്യത്തിനും രോഗശാന്തിക്കുമായി ശ്രീ ധന്വന്തരി ഹോമം",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798009433904-598122.webp"
+    }
+   }
+  },
+  {
    "key": "ta_2461",
    "tags": [
     "money"
@@ -1449,6 +1199,70 @@
    }
   },
   {
+   "key": "kn_2476",
+   "tags": [
+    "shiva"
+   ],
+   "date": "2027-01-05",
+   "v": {
+    "kn": {
+     "id": 2476,
+     "t": "ಋಣ ವಿಮೋಚನ ರುದ್ರಾಭಿಷೇಕ ಮತ್ತು ಶಿವ ಮಹಾಪೂಜೆ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798010851248-190198.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2479",
+   "tags": [],
+   "date": "2027-01-06",
+   "v": {
+    "en": {
+     "id": 2479,
+     "t": "Maa Manasa Devi Sarpadosha Mukti Homa and Abhaya Prapti Puja",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798017429168-310771.webp"
+    }
+   }
+  },
+  {
+   "key": "kn_2492",
+   "tags": [],
+   "date": "2027-01-07",
+   "v": {
+    "kn": {
+     "id": 2492,
+     "t": "ಭದ್ರಕಾಳಿ ಪ್ರತ್ಯಂಗಿರಾ ಹೋಮ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798032916783-84193.webp"
+    }
+   }
+  },
+  {
+   "key": "ml_2478",
+   "tags": [
+    "protection"
+   ],
+   "date": "2027-01-07",
+   "v": {
+    "ml": {
+     "id": 2478,
+     "t": "ശത്രുദോഷശാന്തിക്കും ദൃഷ്ടിദോഷശാന്തിക്കും കുടുംബസംരക്ഷണത്തിനുമായി ശത്രുസംഹാര പ്രത്യംഗിരാ ഹോമം",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798016715573-657679.webp"
+    }
+   }
+  },
+  {
+   "key": "ta_2477",
+   "tags": [],
+   "date": "2027-01-07",
+   "v": {
+    "ta": {
+     "id": 2477,
+     "t": "ஆஞ்சநேய மூல மந்திர ஹோமம் + 1008 வடைமாலை சமர்ப்பணம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798011634122-994014.webp"
+    }
+   }
+  },
+  {
    "key": "te_2426",
    "tags": [
     "protection"
@@ -1459,6 +1273,56 @@
      "id": 2426,
      "t": "భయాల నివారణ, ఆపదల నుంచి రక్షణ కోసం త్రిశక్తి చండీ హోమం",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797836269164-574150.webp"
+    }
+   }
+  },
+  {
+   "key": "ml_2483",
+   "tags": [],
+   "date": "2027-01-08",
+   "v": {
+    "ml": {
+     "id": 2483,
+     "t": "സാമ്പത്തിക അഭിവൃദ്ധിക്കും കടബാധ്യതാശാന്തിക്കും കുടുംബ ഐശ്വര്യത്തിനുമായി ശ്രീ കനകധാരാ ഹോമം",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798019073633-646943.webp"
+    }
+   }
+  },
+  {
+   "key": "ml_2484",
+   "tags": [],
+   "date": "2027-01-09",
+   "v": {
+    "ml": {
+     "id": 2484,
+     "t": "പഠനവിജയത്തിനും ആത്മവിശ്വാസത്തിനും കാര്യസിദ്ധിക്കുമായി ശ്രീ ആഞ്ജനേയ മൂലമന്ത്ര ഹോമം",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798020990779-337946.webp"
+    }
+   }
+  },
+  {
+   "key": "ml_2485",
+   "tags": [
+    "obstacles"
+   ],
+   "date": "2027-01-11",
+   "v": {
+    "ml": {
+     "id": 2485,
+     "t": "ശുഭാരംഭത്തിനും വിഘ്നനിവാരണത്തിനും കാര്യസിദ്ധിക്കുമായി അഷ്ടദ്രവ്യ മഹാഗണപതി ഹോമം",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798022663487-365110.webp"
+    }
+   }
+  },
+  {
+   "key": "ml_2486",
+   "tags": [],
+   "date": "2027-01-13",
+   "v": {
+    "ml": {
+     "id": 2486,
+     "t": "ശത്രുദോഷശാന്തിക്കും മനോധൈര്യത്തിനും മത്സരവിജയത്തിനുമായി ശ്രീ സുബ്രഹ്മണ്യ ശത്രുസംഹാര ത്രിഷ്ടി ഹോമം",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798023546200-391924.webp"
     }
    }
   },
@@ -1477,6 +1341,18 @@
    }
   },
   {
+   "key": "ml_2489",
+   "tags": [],
+   "date": "2027-01-18",
+   "v": {
+    "ml": {
+     "id": 2489,
+     "t": "സന്താനസൗഭാഗ്യത്തിനും അമ്മയുടെയും കുഞ്ഞിൻ്റെയും ക്ഷേമത്തിനുമായി ശ്രീ സന്താനഗോപാല ഹോമം",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798028203357-67476.webp"
+    }
+   }
+  },
+  {
    "key": "te_2462",
    "tags": [],
    "date": "2027-01-18",
@@ -1485,6 +1361,18 @@
      "id": 2462,
      "t": "సంతాన ప్రాప్తి, సత్సంతానం కోసం సంతాన వేణుగోపాల స్వామి హోమం",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797943011078-412491.webp"
+    }
+   }
+  },
+  {
+   "key": "ml_2475",
+   "tags": [],
+   "date": "2027-01-25",
+   "v": {
+    "ml": {
+     "id": 2475,
+     "t": "കുടുംബസമാധാനത്തിനും ഭയനിവാരണത്തിനും കാര്യതടസ്സങ്ങളെ മറികടക്കുന്നതിനുമായി ശ്രീ ശരഭേശ്വര ഹോമം",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798010031728-451849.webp"
     }
    }
   }
