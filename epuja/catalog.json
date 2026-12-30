@@ -1,88 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-29",
- "validUntil": "2026-12-29",
+ "updated": "2026-12-30",
+ "validUntil": "2026-12-30",
  "pujas": [
-  {
-   "key": "en_2085",
-   "tags": [],
-   "date": "2026-12-29",
-   "v": {
-    "en": {
-     "id": 2085,
-     "t": "‘Sarva Manokamna Purti’ Guhyakali Maha Yajna",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796830869388-72101.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2418",
-   "tags": [
-    "protection",
-    "obstacles"
-   ],
-   "date": "2026-12-29",
-   "v": {
-    "en": {
-     "id": 2418,
-     "t": "Maa Baglamukhi Shatru Buddhi Vinashini Yagya & Hanuman Shatrunjay Pujan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797830831904-217171.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2420",
-   "tags": [],
-   "date": "2026-12-29",
-   "v": {
-    "en": {
-     "id": 2420,
-     "t": "Legal Victory Sankalp Puja",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797831313749-745680.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2414",
-   "tags": [
-    "protection",
-    "obstacles"
-   ],
-   "date": "2026-12-29",
-   "v": {
-    "hi": {
-     "id": 2414,
-     "t": "मां बगलामुखी शत्रु बुद्धि विनाशिनी यज्ञ एवं हनुमान शत्रुंजय पूजन",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797830340097-228794.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1769",
-   "tags": [],
-   "date": "2026-12-30",
-   "v": {
-    "en": {
-     "id": 1769,
-     "t": "Vidya Ganapathi Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796128656649-453105.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1709",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2026-12-30",
-   "v": {
-    "ta": {
-     "id": 1709,
-     "t": "வித்யா கணபதி ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795869828504-207294.webp"
-    }
-   }
-  },
   {
    "key": "en_1772",
    "tags": [],
@@ -161,6 +81,21 @@
      "id": 2553,
      "t": "Maa Kamakhya, Maa Kali & Maa Baglamukhi Trishakti Shatru Buddhi Vinashini Mahayagya",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798270858436-459339.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2414",
+   "tags": [
+    "protection",
+    "obstacles"
+   ],
+   "date": "2026-12-31",
+   "v": {
+    "hi": {
+     "id": 2414,
+     "t": "मां बगलामुखी शत्रु बुद्धि विनाशिनी यज्ञ एवं हनुमान शत्रुंजय पूजन",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797830340097-228794.webp"
     }
    }
   },
@@ -542,6 +477,20 @@
      "id": 2568,
      "t": "15 दिवसीय श्री विष्णु सहस्रनाम एवं आदित्य हृदय स्तोत्र पाठ",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798298782387-332148.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2633",
+   "tags": [
+    "shiva"
+   ],
+   "date": "2027-01-01",
+   "v": {
+    "hi": {
+     "id": 2633,
+     "t": "11 रुद्र स्वरूप, 11 विशेष द्रव्य महा रुद्राभिषेक एवं चंद्र शांति पूजा",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798564200737-381065.webp"
     }
    }
   },
@@ -1165,6 +1114,18 @@
    }
   },
   {
+   "key": "en_1769",
+   "tags": [],
+   "date": "2027-01-06",
+   "v": {
+    "en": {
+     "id": 1769,
+     "t": "Vidya Ganapathi Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796128656649-453105.webp"
+    }
+   }
+  },
+  {
    "key": "en_2155",
    "tags": [
     "protection"
@@ -1187,6 +1148,20 @@
      "id": 2479,
      "t": "Maa Manasa Devi Sarpadosha Mukti Homa and Abhaya Prapti Puja",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798017429168-310771.webp"
+    }
+   }
+  },
+  {
+   "key": "ta_1709",
+   "tags": [
+    "obstacles"
+   ],
+   "date": "2027-01-06",
+   "v": {
+    "ta": {
+     "id": 1709,
+     "t": "வித்யா கணபதி ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1795869828504-207294.webp"
     }
    }
   },
@@ -1229,6 +1204,18 @@
      "id": 2601,
      "t": "Margazhi Vaikunta Vasal Amavasai Pitru Tila Homam & Tarpanam",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798459995857-848954.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2627",
+   "tags": [],
+   "date": "2027-01-07",
+   "v": {
+    "en": {
+     "id": 2627,
+     "t": "Anjaneya Moola Mantra Homam + 1008 Vadai Malai Samarpanam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798538740620-426960.webp"
     }
    }
   },
@@ -1285,18 +1272,6 @@
    }
   },
   {
-   "key": "en_2624",
-   "tags": [],
-   "date": "2027-01-08",
-   "v": {
-    "en": {
-     "id": 2624,
-     "t": "Vishwaroopa Vishnumaya Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798524184708-41102.webp"
-    }
-   }
-  },
-  {
    "key": "ml_2483",
    "tags": [],
    "date": "2027-01-08",
@@ -1305,18 +1280,6 @@
      "id": 2483,
      "t": "സാമ്പത്തിക അഭിവൃദ്ധിക്കും കടബാധ്യതാശാന്തിക്കും കുടുംബ ഐശ്വര്യത്തിനുമായി ശ്രീ കനകധാരാ ഹോമം",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798019073633-646943.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_2539",
-   "tags": [],
-   "date": "2027-01-08",
-   "v": {
-    "ta": {
-     "id": 2539,
-     "t": "விஸ்வரூப விஷ்ணுமாயா ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798520767713-469439.webp"
     }
    }
   },
@@ -1356,6 +1319,30 @@
      "id": 2540,
      "t": "மார்கழி திருவோண சந்தான கிருஷ்ண ஹோமம்",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798182849239-375800.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2624",
+   "tags": [],
+   "date": "2027-01-10",
+   "v": {
+    "en": {
+     "id": 2624,
+     "t": "Vishwaroopa Vishnumaya Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798524184708-41102.webp"
+    }
+   }
+  },
+  {
+   "key": "ta_2539",
+   "tags": [],
+   "date": "2027-01-10",
+   "v": {
+    "ta": {
+     "id": 2539,
+     "t": "விஸ்வரூப விஷ்ணுமாயா ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798520767713-469439.webp"
     }
    }
   },
@@ -1426,6 +1413,18 @@
    }
   },
   {
+   "key": "kn_2638",
+   "tags": [],
+   "date": "2027-01-13",
+   "v": {
+    "kn": {
+     "id": 2638,
+     "t": "ಮಹಾ ಸರ್ಪದೋಷ ಪರಿಹಾರ ಪೂಜೆ (ಸರ್ಪ ಸಂಸ್ಕಾರ + ನಾಗ ಪ್ರತಿಷ್ಠಾಪನೆ + ಆಶ್ಲೇಷ ಬಲಿ)",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798608646321-124700.webp"
+    }
+   }
+  },
+  {
    "key": "ml_2486",
    "tags": [],
    "date": "2027-01-13",
@@ -1448,6 +1447,18 @@
      "id": 2516,
      "t": "Maa Bagalamukhi Mahavidya Shatru Nashak Tantric Puja",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798110827203-243439.webp"
+    }
+   }
+  },
+  {
+   "key": "kn_2630",
+   "tags": [],
+   "date": "2027-01-14",
+   "v": {
+    "kn": {
+     "id": 2630,
+     "t": "ಪೂರ್ಣಾ–ಪುಷ್ಕಲಾ ಸಮೇತ ಶ್ರೀ ಧರ್ಮಶಾಸ್ತಾ ಸ್ವರೂಪ ಅಯ್ಯಪ್ಪ ಸ್ವಾಮಿ ಮಹಾಹೋಮ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798551229824-273609.webp"
     }
    }
   },
@@ -1694,6 +1705,20 @@
      "id": 2504,
      "t": "ഭയവും ആശങ്കകളും അകന്ന് മനഃസമാധാനം ലഭിക്കാനും ജീവിതത്തിലെ പ്രതിസന്ധികളെ ധൈര്യത്തോടെ നേരിടാനുമായി ശൂലിനി ദുർഗാ ഹോമം",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798107623781-327132.webp"
+    }
+   }
+  },
+  {
+   "key": "ta_2629",
+   "tags": [
+    "shiva"
+   ],
+   "date": "2027-01-26",
+   "v": {
+    "ta": {
+     "id": 2629,
+     "t": "குடியரசு தின சிறப்பு – பாரத தேச சுபிட்ச மகா சிவ ருத்ர ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798548783353-388255.webp"
     }
    }
   },
