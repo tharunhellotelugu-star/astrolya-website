@@ -1,188 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-31",
- "validUntil": "2026-12-31",
+ "updated": "2027-01-01",
+ "validUntil": "2027-01-01",
  "pujas": [
-  {
-   "key": "en_2438",
-   "tags": [
-    "money",
-    "protection"
-   ],
-   "date": "2026-12-31",
-   "v": {
-    "en": {
-     "id": 2438,
-     "t": "Maa Kali, Maa Tara, Maa Shodashi, Maa Bhuvaneshwari & Maa Baglamukhi Shakti Samriddhi Mahayagya",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797874140512-787132.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2442",
-   "tags": [],
-   "date": "2026-12-31",
-   "v": {
-    "en": {
-     "id": 2442,
-     "t": "10 Mahavidya Pujan and Navachandi Havan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797875014522-223195.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2446",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-12-31",
-   "v": {
-    "en": {
-     "id": 2446,
-     "t": "Maa Baglamukhi-Pratyangira-Kaal Bhairav Kavach Path and Shatru Buddhi Vinashini 21 Kg Red Chilli Havan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797877397852-26458.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2521",
-   "tags": [
-    "navagraha"
-   ],
-   "date": "2026-12-31",
-   "v": {
-    "en": {
-     "id": 2521,
-     "t": "Sarvadosha Nivarana Navagraha Shanti Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798116412030-329103.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2553",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-12-31",
-   "v": {
-    "en": {
-     "id": 2553,
-     "t": "Maa Kamakhya, Maa Kali & Maa Baglamukhi Trishakti Shatru Buddhi Vinashini Mahayagya",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798270858436-459339.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2414",
-   "tags": [
-    "protection",
-    "obstacles"
-   ],
-   "date": "2026-12-31",
-   "v": {
-    "hi": {
-     "id": 2414,
-     "t": "मां बगलामुखी शत्रु बुद्धि विनाशिनी यज्ञ एवं हनुमान शत्रुंजय पूजन",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797830340097-228794.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2423",
-   "tags": [
-    "protection",
-    "obstacles"
-   ],
-   "date": "2026-12-31",
-   "v": {
-    "hi": {
-     "id": 2423,
-     "t": "2026 की अंतिम कालाष्टमी: श्री हनुमान, भैरव, महाकाली संपूर्ण सुरक्षा महायज्ञ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797835162553-172769.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2436",
-   "tags": [
-    "money",
-    "protection"
-   ],
-   "date": "2026-12-31",
-   "v": {
-    "hi": {
-     "id": 2436,
-     "t": "मां बगलामुखी, मां काली, मां तारा, मां षोडशी एवं मां भुवनेश्वरी शक्ति समृद्धि महायज्ञ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797873936349-672207.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2440",
-   "tags": [],
-   "date": "2026-12-31",
-   "v": {
-    "hi": {
-     "id": 2440,
-     "t": "दशमहाविद्या पूजन एवं नवचंडी हवन",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797874453980-413500.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2444",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-12-31",
-   "v": {
-    "hi": {
-     "id": 2444,
-     "t": "मां बगलामुखी-प्रत्यंगिरा-काल भैरव कवच पाठ एवं शत्रु बुद्धि विनाशिनी 21 किलो लाल मिर्च हवन",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797877235521-87424.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2448",
-   "tags": [
-    "protection"
-   ],
-   "date": "2026-12-31",
-   "v": {
-    "hi": {
-     "id": 2448,
-     "t": "मां कामाख्या, मां काली एवं मां बगलामुखी त्रिशक्ति शत्रु बुद्धि विनाशिनी महायज्ञ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797878694360-201952.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_2505",
-   "tags": [],
-   "date": "2026-12-31",
-   "v": {
-    "ta": {
-     "id": 2505,
-     "t": "சர்வதோஷ நிவாரண நவக்கிரக சாந்தி ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798108369767-244008.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1764",
-   "tags": [
-    "money"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "en": {
-     "id": 1764,
-     "t": "Lakshmi Ganapathi Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796119313191-325332.webp"
-    }
-   }
-  },
   {
    "key": "en_2271",
    "tags": [
@@ -220,61 +40,6 @@
      "id": 2358,
      "t": "Maha Arogya Dhanvantari Homam 2027",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797424029682-888528.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2386",
-   "tags": [
-    "money",
-    "protection",
-    "health"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "en": {
-     "id": 2386,
-     "t": "New Year Special: Maa Baglamukhi – Pratyangira – Mahabhairav Maha Puja for Health, Protection & Wealth",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797570107681-140498.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2422",
-   "tags": [
-    "money",
-    "health"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "en": {
-     "id": 2422,
-     "t": "Wealth-Success-Health Maha TriSakthi Homams 2027",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797936095927-54055.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2519",
-   "tags": [],
-   "date": "2027-01-01",
-   "v": {
-    "en": {
-     "id": 2519,
-     "t": "New Year Special: Feed 101 People in Need",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798115137094-858886.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2526",
-   "tags": [],
-   "date": "2027-01-01",
-   "v": {
-    "en": {
-     "id": 2526,
-     "t": "New Year Special: 1008 Durva Archana, Haridra Ganpati Abhishek and Atharvashirsha Havan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798135332422-419513.webp"
     }
    }
   },
@@ -330,18 +95,6 @@
      "id": 2570,
      "t": "15-Day Shri Vishnu Sahasranama & Aditya Hriday Stotra Recitation",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798299074191-884818.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2466",
-   "tags": [],
-   "date": "2027-01-01",
-   "v": {
-    "hi": {
-     "id": 2466,
-     "t": "नववर्ष विशेष: 101 जरूरतमंदों को अन्न सेवा",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797946503491-761848.webp"
     }
    }
   },
@@ -457,49 +210,6 @@
    }
   },
   {
-   "key": "ml_2340",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "ml": {
-     "id": 2340,
-     "t": "21,000 കറുകമാല അർച്ചനയും ഋണവിമോചന ഗണപതി ഹോമവും",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797412123226-638676.webp"
-    }
-   }
-  },
-  {
-   "key": "ml_2341",
-   "tags": [
-    "navagraha"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "ml": {
-     "id": 2341,
-     "t": "നവധാന്യ ദാനവും സൂര്യാദി നവഗ്രഹ ശാന്തി പൂജയും",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797413128755-386598.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_1720",
-   "tags": [
-    "money",
-    "obstacles"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "ta": {
-     "id": 1720,
-     "t": "லட்சுமி கணபதி ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796036548628-967161.webp"
-    }
-   }
-  },
-  {
    "key": "ta_2270",
    "tags": [
     "money",
@@ -537,61 +247,6 @@
      "id": 2338,
      "t": "மஹா ஆரோக்கிய தன்வந்திரி ஹோமம் 2027",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797407818431-542851.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_2417",
-   "tags": [],
-   "date": "2027-01-01",
-   "v": {
-    "ta": {
-     "id": 2417,
-     "t": "புத்தாண்டு சிறப்பு முப்பெரும் ஹோமங்கள் 2027",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797830547687-337692.webp"
-    }
-   }
-  },
-  {
-   "key": "te_2356",
-   "tags": [
-    "navagraha"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "te": {
-     "id": 2356,
-     "t": "నూతన సంవత్సర ప్రత్యేక సంపూర్ణ నవగ్రహ శాంతి హోమం",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797943732470-753125.webp"
-    }
-   }
-  },
-  {
-   "key": "te_2366",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "te": {
-     "id": 2366,
-     "t": "సంకటమోచన కార్యసిద్ధి దూర్వా గణపతి మహా హోమం",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797427141993-947060.webp"
-    }
-   }
-  },
-  {
-   "key": "te_2591",
-   "tags": [
-    "money",
-    "obstacles"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "te": {
-     "id": 2591,
-     "t": "శ్రీ మహాలక్ష్మీ కుబేర గణపతి హోమం",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798451056581-676092.webp"
     }
    }
   },
@@ -839,20 +494,6 @@
    }
   },
   {
-   "key": "en_2593",
-   "tags": [
-    "health"
-   ],
-   "date": "2027-01-03",
-   "v": {
-    "en": {
-     "id": 2593,
-     "t": "Sri Dhanvantari Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798436313026-949271.webp"
-    }
-   }
-  },
-  {
    "key": "en_2599",
    "tags": [
     "money"
@@ -967,21 +608,6 @@
      "id": 2620,
      "t": "घर, जमीन और संपत्ति विवादों में सफलता के लिए महापूजा",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798484231971-362979.webp"
-    }
-   }
-  },
-  {
-   "key": "ml_2474",
-   "tags": [
-    "money",
-    "health"
-   ],
-   "date": "2027-01-03",
-   "v": {
-    "ml": {
-     "id": 2474,
-     "t": "ആയുരാരോഗ്യത്തിനും രോഗശാന്തിക്കുമായി ശ്രീ ധന്വന്തരി ഹോമം",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798009433904-598122.webp"
     }
    }
   },
@@ -1286,6 +912,20 @@
    }
   },
   {
+   "key": "hi_2712",
+   "tags": [
+    "shiva"
+   ],
+   "date": "2027-01-05",
+   "v": {
+    "hi": {
+     "id": 2712,
+     "t": "श्री महाकाल रुद्राभिषेक",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798728564471-193363.webp"
+    }
+   }
+  },
+  {
    "key": "ml_2475",
    "tags": [],
    "date": "2027-01-05",
@@ -1320,20 +960,6 @@
      "id": 1769,
      "t": "Vidya Ganapathi Homam",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796128656649-453105.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2155",
-   "tags": [
-    "protection"
-   ],
-   "date": "2027-01-06",
-   "v": {
-    "en": {
-     "id": 2155,
-     "t": "Tantra-Mantra Nivaran and Shatru Badha Shanti: Maa Meldi Shabar Mahahavan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798266259930-692048.webp"
     }
    }
   },
@@ -1390,20 +1016,6 @@
    }
   },
   {
-   "key": "en_2594",
-   "tags": [
-    "protection"
-   ],
-   "date": "2027-01-07",
-   "v": {
-    "en": {
-     "id": 2594,
-     "t": "Sarva Badha & Shatru Nivarak Mahakali Maha Havan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798438074435-169225.webp"
-    }
-   }
-  },
-  {
    "key": "en_2601",
    "tags": [
     "karma"
@@ -1430,20 +1042,6 @@
    }
   },
   {
-   "key": "en_2649",
-   "tags": [
-    "protection"
-   ],
-   "date": "2027-01-07",
-   "v": {
-    "en": {
-     "id": 2649,
-     "t": "For Protection from Hostility, Relief from the Evil Eye and Family Safety – Shatru Samhara Pratyangira Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798627895391-767181.webp"
-    }
-   }
-  },
-  {
    "key": "en_2679",
    "tags": [
     "protection"
@@ -1454,6 +1052,103 @@
      "id": 2679,
      "t": "Kaal Raksha Mahapuja",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798651065274-522574.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2701",
+   "tags": [
+    "shani",
+    "protection"
+   ],
+   "date": "2027-01-07",
+   "v": {
+    "hi": {
+     "id": 2701,
+     "t": "मां बगलामुखी तंत्रोक्त हवन एवं शनि तिल तेल अभिषेक",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798726418567-682716.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2703",
+   "tags": [
+    "protection",
+    "obstacles"
+   ],
+   "date": "2027-01-07",
+   "v": {
+    "hi": {
+     "id": 2703,
+     "t": "मां बगलामुखी शत्रु बुद्धि विनाशिनी यज्ञ एवं हनुमान शत्रुंजय पूजन: वर्ष की पहली अमावस्या विशेष",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798726832123-591105.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2705",
+   "tags": [
+    "protection",
+    "obstacles"
+   ],
+   "date": "2027-01-07",
+   "v": {
+    "hi": {
+     "id": 2705,
+     "t": "मां बगलामुखी, काल भैरव एवं संकट मोचन हनुमान सर्व कष्ट निवारण पूजा एवं यज्ञ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798727081770-893739.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2707",
+   "tags": [],
+   "date": "2027-01-07",
+   "v": {
+    "hi": {
+     "id": 2707,
+     "t": "जरूरतमंदों के लिए कंबल वितरण सेवा",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798727662965-347035.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2710",
+   "tags": [
+    "shani"
+   ],
+   "date": "2027-01-07",
+   "v": {
+    "hi": {
+     "id": 2710,
+     "t": "शनि साढ़ेसाती पीड़ा शांति, तिल-तेल अभिषेक व महादशा शांति महापूजा",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798728398294-287006.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2713",
+   "tags": [],
+   "date": "2027-01-07",
+   "v": {
+    "hi": {
+     "id": 2713,
+     "t": "विष्णु सहस्रनाम पाठ, पीपल पर 1008 लीटर हल्दी अभिषेक एवं 108 तिल दीपदान",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798728572241-253968.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2716",
+   "tags": [
+    "karma"
+   ],
+   "date": "2027-01-07",
+   "v": {
+    "hi": {
+     "id": 2716,
+     "t": "पितृ दोष शांति महापूजा एवं काशी गंगा आरती",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798731097662-727648.webp"
     }
    }
   },
@@ -1524,14 +1219,16 @@
    }
   },
   {
-   "key": "en_2670",
-   "tags": [],
+   "key": "en_1764",
+   "tags": [
+    "money"
+   ],
    "date": "2027-01-08",
    "v": {
     "en": {
-     "id": 2670,
-     "t": "Shri Kanakadhara Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798641568304-158167.webp"
+     "id": 1764,
+     "t": "Lakshmi Ganapathi Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796119313191-325332.webp"
     }
    }
   },
@@ -1544,6 +1241,21 @@
      "id": 2483,
      "t": "സാമ്പത്തിക അഭിവൃദ്ധിക്കും കടബാധ്യതാശാന്തിക്കും കുടുംബ ഐശ്വര്യത്തിനുമായി ശ്രീ കനകധാരാ ഹോമം",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798019073633-646943.webp"
+    }
+   }
+  },
+  {
+   "key": "ta_1720",
+   "tags": [
+    "money",
+    "obstacles"
+   ],
+   "date": "2027-01-08",
+   "v": {
+    "ta": {
+     "id": 1720,
+     "t": "லட்சுமி கணபதி ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796036548628-967161.webp"
     }
    }
   },
@@ -1571,18 +1283,6 @@
      "id": 2641,
      "t": "Margazhi Thiruvonam Santhana Krishna Homam (For Progeny & Children’s Well-Being)",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798622178015-445820.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2674",
-   "tags": [],
-   "date": "2027-01-09",
-   "v": {
-    "en": {
-     "id": 2674,
-     "t": "Shri Anjaneya Moola Mantra Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798645773815-461453.webp"
     }
    }
   },
@@ -1713,16 +1413,14 @@
    }
   },
   {
-   "key": "en_2658",
-   "tags": [
-    "protection"
-   ],
+   "key": "en_2700",
+   "tags": [],
    "date": "2027-01-13",
    "v": {
     "en": {
-     "id": 2658,
-     "t": "Sri Subrahmanya Shatru Samhara Trishti Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798631848934-543103.webp"
+     "id": 2700,
+     "t": "Ashlesha Bali & Naga Pratishthapana – The Divine Twin Puja for Sarpa Dosha Shanti",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798722112125-341210.webp"
     }
    }
   },
@@ -1834,21 +1532,7 @@
     "te": {
      "id": 2495,
      "t": "పూర్ణ, పుష్కలా సమేత శ్రీ ధర్మశాస్తా స్వరూప అయ్యప్ప స్వామి మహా హోమం",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798636051366-156557.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2592",
-   "tags": [
-    "money"
-   ],
-   "date": "2027-01-15",
-   "v": {
-    "en": {
-     "id": 2592,
-     "t": "Maa Ashapura Pooja Mahahavan for Wealth, Happiness & Prosperity",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798435321203-63813.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798702210127-222452.webp"
     }
    }
   },
@@ -1863,6 +1547,35 @@
      "id": 2464,
      "t": "పితృశాంతి, పితృదోష నివారణ కోసం పితృ తిలతర్పణం, తిలహోమం",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797944417230-997084.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2694",
+   "tags": [
+    "protection",
+    "obstacles"
+   ],
+   "date": "2027-01-16",
+   "v": {
+    "hi": {
+     "id": 2694,
+     "t": "मां बगलामुखी शत्रु बुद्धि विनाशिनी यज्ञ एवं हनुमान शत्रुंजय पूजन",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798708735720-656152.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2699",
+   "tags": [
+    "protection"
+   ],
+   "date": "2027-01-16",
+   "v": {
+    "hi": {
+     "id": 2699,
+     "t": "मां बगलामुखी-प्रत्यंगिरा-काल भैरव कवच पाठ एवं शत्रु बुद्धि विनाशिनी 21 किलो लाल मिर्च हवन",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798722583664-868546.webp"
     }
    }
   },
@@ -1890,18 +1603,6 @@
      "id": 2551,
      "t": "Santan Unnati, Arogya & Kalyana Homa",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798268192774-805738.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2671",
-   "tags": [],
-   "date": "2027-01-18",
-   "v": {
-    "en": {
-     "id": 2671,
-     "t": "Shri Santhana Gopala Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798643303697-620465.webp"
     }
    }
   },
