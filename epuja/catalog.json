@@ -1,269 +1,8 @@
 {
  "version": 1,
- "updated": "2027-01-01",
- "validUntil": "2027-01-01",
+ "updated": "2027-01-02",
+ "validUntil": "2027-01-02",
  "pujas": [
-  {
-   "key": "en_2271",
-   "tags": [
-    "money"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "en": {
-     "id": 2271,
-     "t": "New Year Special Lakshmi Kubera Ganapathi Homam 2027",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797833852056-639579.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2299",
-   "tags": [],
-   "date": "2027-01-01",
-   "v": {
-    "en": {
-     "id": 2299,
-     "t": "Thiruparankundram New Year Special Subramanya Homam 2027",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797328844684-193638.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2358",
-   "tags": [
-    "health"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "en": {
-     "id": 2358,
-     "t": "Maha Arogya Dhanvantari Homam 2027",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797424029682-888528.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2532",
-   "tags": [
-    "shiva"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "en": {
-     "id": 2532,
-     "t": "11 Rudra Swarup, 11 Vishesh Dravya Maha Rudrabhishek for Chandra Shanti",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798137633309-609495.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2536",
-   "tags": [
-    "navagraha"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "en": {
-     "id": 2536,
-     "t": "9-Day Navgrah Mool Mantra Jaap and Grah Dosh Shanti Navsamidha Havan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798177859496-5471.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2566",
-   "tags": [
-    "health",
-    "shiva"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "en": {
-     "id": 2566,
-     "t": "30-Day Yamkeshwar Mahamrityunjaya Rudrabhishek",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798294853826-825892.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2570",
-   "tags": [],
-   "date": "2027-01-01",
-   "v": {
-    "en": {
-     "id": 2570,
-     "t": "15-Day Shri Vishnu Sahasranama & Aditya Hriday Stotra Recitation",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798299074191-884818.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2522",
-   "tags": [
-    "money"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "hi": {
-     "id": 2522,
-     "t": "नव वर्ष विशेष: त्रि-शक्ति कुबेर-लक्ष्मी-गणपति धनप्राप्ति हवन (डोडीताल)",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798134719212-604744.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2524",
-   "tags": [],
-   "date": "2027-01-01",
-   "v": {
-    "hi": {
-     "id": 2524,
-     "t": "नववर्ष विशेष: 1008 दूर्वा अर्चना, हरिद्रा गणपति अभिषेक एवं अथर्वशीर्ष हवन",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798134960646-458006.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2528",
-   "tags": [
-    "money",
-    "health",
-    "shiva"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "hi": {
-     "id": 2528,
-     "t": "महा आरोग्य धन्वंतरि एवं महामृत्युंजय रुद्राभिषेक",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798136990016-343038.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2530",
-   "tags": [
-    "shiva"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "hi": {
-     "id": 2530,
-     "t": "11 रुद्र स्वरूप, 11 विशेष द्रव्य महा रुद्राभिषेक एवं चंद्र शांति पूजा",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798137253647-485670.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2534",
-   "tags": [
-    "navagraha"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "hi": {
-     "id": 2534,
-     "t": "नववर्ष विशेष: 9 दिवसीय नवग्रह मूल मंत्र जाप एवं ग्रह दोष शांति नवसमिधा हवन",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798177460576-795636.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2563",
-   "tags": [
-    "health",
-    "shiva"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "hi": {
-     "id": 2563,
-     "t": "30 दिवसीय यमकेश्वर महादेव महामृत्युंजय रुद्राभिषेक",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798294509267-329882.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2568",
-   "tags": [],
-   "date": "2027-01-01",
-   "v": {
-    "hi": {
-     "id": 2568,
-     "t": "15 दिवसीय श्री विष्णु सहस्रनाम एवं आदित्य हृदय स्तोत्र पाठ",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798298782387-332148.webp"
-    }
-   }
-  },
-  {
-   "key": "hi_2633",
-   "tags": [
-    "shiva"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "hi": {
-     "id": 2633,
-     "t": "11 रुद्र स्वरूप, 11 विशेष द्रव्य महा रुद्राभिषेक एवं चंद्र शांति पूजा",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798564200737-381065.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_2270",
-   "tags": [
-    "money",
-    "obstacles"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "ta": {
-     "id": 2270,
-     "t": "புத்தாண்டு சிறப்பு லட்சுமி குபேர கணபதி ஹோமம் 2027",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797833753041-642593.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_2295",
-   "tags": [],
-   "date": "2027-01-01",
-   "v": {
-    "ta": {
-     "id": 2295,
-     "t": "புத்தாண்டு சிறப்பு சுப்ரமணிய ஹோமம் 2027",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797318039157-259409.webp"
-    }
-   }
-  },
-  {
-   "key": "ta_2338",
-   "tags": [
-    "health"
-   ],
-   "date": "2027-01-01",
-   "v": {
-    "ta": {
-     "id": 2338,
-     "t": "மஹா ஆரோக்கிய தன்வந்திரி ஹோமம் 2027",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1797407818431-542851.webp"
-    }
-   }
-  },
-  {
-   "key": "en_1766",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2027-01-02",
-   "v": {
-    "en": {
-     "id": 1766,
-     "t": "Sankatahara Ganapathi Homam",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796120174909-370474.webp"
-    }
-   }
-  },
   {
    "key": "en_1850",
    "tags": [],
@@ -273,64 +12,6 @@
      "id": 1850,
      "t": "Seven-Birth Sins Cleansing & Dakshina Kali Stotra Recitation",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796458072701-279051.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2555",
-   "tags": [
-    "shani"
-   ],
-   "date": "2027-01-02",
-   "v": {
-    "en": {
-     "id": 2555,
-     "t": "Shani Sade Sati, Dhhaiya and Mahadasha Shanti Maha Puja and Shani Til-Tailabhishek",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798271079682-877606.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2574",
-   "tags": [
-    "shani"
-   ],
-   "date": "2027-01-02",
-   "v": {
-    "en": {
-     "id": 2574,
-     "t": "Sarva Rashi Complete Shani Pida Shanti Sadhana & Mahapuja",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798373009908-253821.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2578",
-   "tags": [
-    "shani",
-    "obstacles"
-   ],
-   "date": "2027-01-02",
-   "v": {
-    "en": {
-     "id": 2578,
-     "t": "23,000 Shani Mool Mantra Jaap & Sankatmochan Hanuman Ashtak Path",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798373205498-305858.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2588",
-   "tags": [
-    "rahu_ketu",
-    "shiva"
-   ],
-   "date": "2027-01-02",
-   "v": {
-    "en": {
-     "id": 2588,
-     "t": "Moolank 4 Special: Rahu Shanti Mahapuja & Shiv Rudrabhishek",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798379188848-806125.webp"
     }
    }
   },
@@ -454,20 +135,6 @@
    }
   },
   {
-   "key": "ta_1722",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2027-01-02",
-   "v": {
-    "ta": {
-     "id": 1722,
-     "t": "சங்கடஹர கணபதி ஹோமம்",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796040505201-819921.webp"
-    }
-   }
-  },
-  {
    "key": "en_1767",
    "tags": [],
    "date": "2027-01-03",
@@ -504,34 +171,6 @@
      "id": 2599,
      "t": "Margazhi Ekadashi Mahalakshmi Sri Suktam Homam",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798456284036-279904.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2643",
-   "tags": [
-    "money"
-   ],
-   "date": "2027-01-03",
-   "v": {
-    "en": {
-     "id": 2643,
-     "t": "Sanwaliya Seth Karza-Mukti Pujan & Kanakdhara Hawan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798623146647-950079.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2686",
-   "tags": [
-    "karma"
-   ],
-   "date": "2027-01-03",
-   "v": {
-    "en": {
-     "id": 2686,
-     "t": "7 Past Lives Dosha Nivaran 11 Vishnu Sahasranama Path & Paap-Kshaya Mahayagya",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798657134506-489331.webp"
     }
    }
   },
@@ -676,63 +315,6 @@
    }
   },
   {
-   "key": "en_2652",
-   "tags": [
-    "shiva"
-   ],
-   "date": "2027-01-04",
-   "v": {
-    "en": {
-     "id": 2652,
-     "t": "Kamleshwar Mahadev Maha Rudrabhishek: Kamal Pushpa Archana, 108 Deep Daan and Sudarshan Yagya",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798630551467-186309.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2656",
-   "tags": [
-    "shiva"
-   ],
-   "date": "2027-01-04",
-   "v": {
-    "en": {
-     "id": 2656,
-     "t": "Ekling Ji Maharaj Maha Rudrabhishek and Rudra Havan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798631189167-787024.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2664",
-   "tags": [
-    "shiva"
-   ],
-   "date": "2027-01-04",
-   "v": {
-    "en": {
-     "id": 2664,
-     "t": "Chandra Yantra Shanti Pujan & Kamleshwar Mahadev Rudrabhishek",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798636348810-726983.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2668",
-   "tags": [
-    "health",
-    "shiva"
-   ],
-   "date": "2027-01-04",
-   "v": {
-    "en": {
-     "id": 2668,
-     "t": "Sthirta, Aarogya Evam Candra Shanti Rudrabhishek (Birth Dates 2, 11, 20, 29)",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798636842265-721145.webp"
-    }
-   }
-  },
-  {
    "key": "hi_2596",
    "tags": [
     "shiva"
@@ -826,47 +408,6 @@
      "id": 1768,
      "t": "Runa Mochana Ganapathi Homam",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796126578840-980455.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2677",
-   "tags": [],
-   "date": "2027-01-05",
-   "v": {
-    "en": {
-     "id": 2677,
-     "t": "Manglik Dosha Nivaran Mahapuja, Bhaat Puja & Shri Mangalnath Mahabhishek",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798651021534-597151.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2680",
-   "tags": [
-    "obstacles"
-   ],
-   "date": "2027-01-05",
-   "v": {
-    "en": {
-     "id": 2680,
-     "t": "Special Sankatmochan Anushthan for Nazar Dosha, Tantrik Badha, Kala Jadu & Bhoot-Pret Nivaran",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798651377080-126985.webp"
-    }
-   }
-  },
-  {
-   "key": "en_2684",
-   "tags": [
-    "protection",
-    "obstacles"
-   ],
-   "date": "2027-01-05",
-   "v": {
-    "en": {
-     "id": 2684,
-     "t": "7,000 Mangal Graha Shanti Mantra Jaap & Hanuman Suraksha Maha-Hawan",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798651964380-790915.webp"
     }
    }
   },
@@ -1051,7 +592,7 @@
     "en": {
      "id": 2679,
      "t": "Kaal Raksha Mahapuja",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798651065274-522574.webp"
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798800547915-791735.webp"
     }
    }
   },
@@ -1153,16 +694,42 @@
    }
   },
   {
-   "key": "ml_2478",
+   "key": "hi_2721",
    "tags": [
     "protection"
    ],
    "date": "2027-01-07",
    "v": {
-    "ml": {
-     "id": 2478,
-     "t": "ശത്രുദോഷശാന്തിക്കും ദൃഷ്ടിദോഷശാന്തിക്കും കുടുംബസംരക്ഷണത്തിനുമായി ശത്രുസംഹാര പ്രത്യംഗിരാ ഹോമം",
-     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798016715573-657679.webp"
+    "hi": {
+     "id": 2721,
+     "t": "मां कामाख्या सिद्ध कवच पाठ एवं तांत्रोक्त शत्रु संहार हवन",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798807253522-956700.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2723",
+   "tags": [],
+   "date": "2027-01-07",
+   "v": {
+    "hi": {
+     "id": 2723,
+     "t": "दस महाविद्या पूजन एवं हवन",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798807483840-549129.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2725",
+   "tags": [
+    "protection"
+   ],
+   "date": "2027-01-07",
+   "v": {
+    "hi": {
+     "id": 2725,
+     "t": "महाकाली अमावस्या विशेष: 11,000 काली मूल मंत्र जाप, महाकाली कवच पाठ एवं काली हवन",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798807621742-724237.webp"
     }
    }
   },
@@ -1233,6 +800,48 @@
    }
   },
   {
+   "key": "hi_2727",
+   "tags": [
+    "money"
+   ],
+   "date": "2027-01-08",
+   "v": {
+    "hi": {
+     "id": 2727,
+     "t": "मां कमलात्मिका विशेष: श्री सूक्त पाठ, कमल पुष्प अर्चन एवं लक्ष्मी हवन",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798809795558-940651.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2729",
+   "tags": [
+    "money"
+   ],
+   "date": "2027-01-08",
+   "v": {
+    "hi": {
+     "id": 2729,
+     "t": "धनप्राप्ति कनकधारा स्तोत्र पाठ, अष्टलक्ष्मी पूजन एवं लक्ष्मी-कुबेर ऋण मुक्ति यज्ञ",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798809942233-307792.webp"
+    }
+   }
+  },
+  {
+   "key": "hi_2731",
+   "tags": [
+    "money"
+   ],
+   "date": "2027-01-08",
+   "v": {
+    "hi": {
+     "id": 2731,
+     "t": "कर्ज मुक्ति कुबेर-लक्ष्मी श्रीसूक्त पाठ एवं कमलगट्टा अभिषेक",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798810265775-144085.webp"
+    }
+   }
+  },
+  {
    "key": "ml_2483",
    "tags": [],
    "date": "2027-01-08",
@@ -1256,6 +865,20 @@
      "id": 1720,
      "t": "லட்சுமி கணபதி ஹோமம்",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796036548628-967161.webp"
+    }
+   }
+  },
+  {
+   "key": "en_1766",
+   "tags": [
+    "obstacles"
+   ],
+   "date": "2027-01-09",
+   "v": {
+    "en": {
+     "id": 1766,
+     "t": "Sankatahara Ganapathi Homam",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796120174909-370474.webp"
     }
    }
   },
@@ -1295,6 +918,20 @@
      "id": 2484,
      "t": "പഠനവിജയത്തിനും ആത്മവിശ്വാസത്തിനും കാര്യസിദ്ധിക്കുമായി ശ്രീ ആഞ്ജനേയ മൂലമന്ത്ര ഹോമം",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798020990779-337946.webp"
+    }
+   }
+  },
+  {
+   "key": "ta_1722",
+   "tags": [
+    "obstacles"
+   ],
+   "date": "2027-01-09",
+   "v": {
+    "ta": {
+     "id": 1722,
+     "t": "சங்கடஹர கணபதி ஹோமம்",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1796040505201-819921.webp"
     }
    }
   },
@@ -1421,6 +1058,18 @@
      "id": 2700,
      "t": "Ashlesha Bali & Naga Pratishthapana – The Divine Twin Puja for Sarpa Dosha Shanti",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798722112125-341210.webp"
+    }
+   }
+  },
+  {
+   "key": "en_2718",
+   "tags": [],
+   "date": "2027-01-13",
+   "v": {
+    "en": {
+     "id": 2718,
+     "t": "Sri Subrahmanya Mahapuja for Naga Dosha & Kuja Dosha Nivarana",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798788697995-162210.webp"
     }
    }
   },
@@ -1639,6 +1288,20 @@
      "id": 2659,
      "t": "ಶ್ರೀ ಸಂತಾನ ಗೋಪಾಲಕೃಷ್ಣ ಹೋಮ ಮತ್ತು ಬಾಲಕೃಷ್ಣ ಪೂಜೆ",
      "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798632249332-867239.webp"
+    }
+   }
+  },
+  {
+   "key": "ml_2478",
+   "tags": [
+    "protection"
+   ],
+   "date": "2027-01-19",
+   "v": {
+    "ml": {
+     "id": 2478,
+     "t": "ശത്രുദോഷശാന്തിക്കും ദൃഷ്ടിദോഷശാന്തിക്കും കുടുംബസംരക്ഷണത്തിനുമായി ശത്രുസംഹാര പ്രത്യംഗിരാ ഹോമം",
+     "img": "https://dckcb1jmzpjth.cloudfront.net/pooja/images/temp/1798016715573-657679.webp"
     }
    }
   },
